@@ -1,0 +1,13 @@
+# Stage 1 pipeline configuration.
+# Directory paths are relative to the repo root (resolved in src/utils.py).
+
+segment_length_seconds: 8
+
+audio:
+  sample_rate: 16000
+  channels: 1
+
+paths:
+  raw_dir: data/raw
+  audio_dir: data/audio
+  segments_dir: data/segments

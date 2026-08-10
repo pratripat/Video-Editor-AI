@@ -1,0 +1,7 @@
+# Stage 1 — video processing foundation. Minimal by design.
+# Pipeline itself is stdlib-only (subprocess/json/logging/pathlib/wave);
+# PyYAML is the only runtime dep (config file parsing).
+PyYAML>=6.0
+
+# dev / test
+pytest>=7.0

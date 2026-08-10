@@ -114,3 +114,57 @@ while keeping the creator in control through an interactive editing timeline.
 
 **Status:** 🚧 Early development
 
+---
+
+## Getting Started — Stage 1 (video processing foundation)
+
+Stage 1 turns a raw video into three artifacts later stages build on:
+
+1. **Metadata** — duration, fps, resolution, codec, file size (via `ffprobe`)
+2. **Audio** — mono 16 kHz WAV, deliberately in the exact format Whisper (Stage 2) expects
+3. **Segments** — a naive fixed-interval segment list (`data/segments/{video_id}.json`)
+
+### Requirements
+
+- Python 3.10+ with `pip install -r requirements.txt`
+- FFmpeg + ffprobe on PATH
+
+### Run end-to-end
+
+```bash
+# drop a video in data/raw/, then:
+python -m src.pipeline data/raw/my_video.mp4
+
+# or in a Colab cell / script:
+from src.pipeline import run_pipeline
+summary = run_pipeline("data/raw/my_video.mp4")
+```
+
+Outputs land in `data/audio/` (WAV) and `data/segments/` (JSON). Config lives in
+`configs/config.yaml` (segment length, sample rate, output dirs). A video with no
+audio track fails with a clear error instead of a crash. No scene detection yet —
+that's a deliberate later upgrade.
+
+### Tests
+
+```bash
+python -m pytest
+```
+
+22 tests cover segmentation math (evenly divisible / remainder / very short /
+fractional durations), metadata extraction, and 16 kHz mono WAV verification.
+Ingest/audio tests mock ffprobe/ffmpeg; one integration test generates a real
+video and runs the full pipeline (auto-skips if ffmpeg is missing).
+
+### Repo layout
+
+```
+src/ingest.py         ffprobe metadata extraction
+src/audio_extract.py  ffmpeg -> mono 16 kHz WAV
+src/segment.py        fixed-interval segmentation (pure math)
+src/pipeline.py       orchestration + CLI
+src/utils.py          path/config/logging helpers
+configs/config.yaml   pipeline config
+tests/                test suite
+```
+

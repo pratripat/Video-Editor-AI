@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Media / extracted audio — never commit
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.flac
+
+# Raw inputs and extracted audio (keep the .gitkeep placeholders)
+data/raw/*
+data/audio/*
+!data/raw/.gitkeep
+!data/audio/.gitkeep

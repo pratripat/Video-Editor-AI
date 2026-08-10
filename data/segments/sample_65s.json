@@ -1,0 +1,56 @@
+[
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0000",
+    "start": 0.0,
+    "end": 8.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0001",
+    "start": 8.0,
+    "end": 16.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0002",
+    "start": 16.0,
+    "end": 24.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0003",
+    "start": 24.0,
+    "end": 32.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0004",
+    "start": 32.0,
+    "end": 40.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0005",
+    "start": 40.0,
+    "end": 48.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0006",
+    "start": 48.0,
+    "end": 56.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0007",
+    "start": 56.0,
+    "end": 64.0
+  },
+  {
+    "video_id": "sample_65s",
+    "segment_id": "sample_65s_0008",
+    "start": 64.0,
+    "end": 65.0
+  }
+]
