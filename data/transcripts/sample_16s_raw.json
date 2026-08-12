@@ -1,0 +1,21 @@
+{
+  "video_id": "sample_16s",
+  "model_size": "small",
+  "language": "en",
+  "audio_duration": 16.02175,
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.54,
+      "text": " You",
+      "words": [
+        {
+          "word": " You",
+          "start": 0.0,
+          "end": 1.54
+        }
+      ]
+    }
+  ]
+}

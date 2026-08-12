@@ -3,5 +3,9 @@
 # PyYAML is the only runtime dep (config file parsing).
 PyYAML>=6.0
 
+# Stage 2 — speech understanding (Whisper via CTranslate2 for speed/memory).
+# Only needed when running with --transcribe; CPU works, GPU is faster.
+faster-whisper>=1.0
+
 # dev / test
 pytest>=7.0

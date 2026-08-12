@@ -1,0 +1,596 @@
+[
+  {
+    "segment_id": "P_Og8f8xvyg_0000",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Hook introducing the main premise with a humorous edit."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0001",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Summarizes the overall positive experience of the transition."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0002",
+    "label": "KEEP",
+    "confidence": 0.7,
+    "rationale": "Visual B-roll showing real-world usage of the device."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0003",
+    "label": "KEEP",
+    "confidence": 0.68,
+    "rationale": "Demonstrates the physical docking process of the Steam Deck."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0004",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Discusses specs and general usability after months of testing."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0005",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Explains the operating system foundations."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0006",
+    "label": "KEEP",
+    "confidence": 0.7,
+    "rationale": "High-level overview of the video's outline structure."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0007",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Overly detailed outline list that slows down the intro."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0008",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Continuation of the dry video outline list."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0009",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Further outline detail and low-energy pacing."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0010",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Explains the unique motivation for creating this video."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0011",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Repetitive reasoning about lack of similar videos online."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0012",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Introduces game dev tools, starting with Godot."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0013",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Specifies Godot version and highlights its smooth performance."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0014",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Details performance expectations for 2D vs 3D projects."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0015",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Discusses Aseprite for pixel art creation."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0016",
+    "label": "KEEP",
+    "confidence": 0.7,
+    "rationale": "Compares Aseprite workflow to standard operating systems."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0017",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Highlights native OS constraints and the Steam workaround."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0018",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Tedious explanation of file system differences under Proton."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0019",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Presents LibreSprite as a free alternative option."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0020",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Unnecessary historical trivia about LibreSprite's origins."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0021",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Dynamic correction segment about 4K resolution bugs."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0022",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Provides helpful troubleshooting details for resolution glitches."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0023",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Delivers practical recommendation for Aseprite on monitor setup."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0024",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Introduces Krita as a viable Photoshop alternative."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0025",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Begins discussion on version control solutions."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0026",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Compares various Git clients on Linux."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0027",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Explains GitKraken limitations for free users."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0028",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Details GitiApp experience and authentication."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0029",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Introduces GitNoodle as the preferred choice."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0030",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Trivial details about basic single-branch workflow."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0031",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Discusses screenshot tools on the system."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0032",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Repetitive summary of game dev tools."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0033",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Covers physical workspace switching workflow."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0034",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Highlights sleep mode features for desktop mode."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0035",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Introduces Godot benchmark performance tests."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0036",
+    "label": "KEEP",
+    "confidence": 0.76,
+    "rationale": "Explains the results of the rigid-body collision test."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0037",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Slow-paced segment showing static test logs."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0038",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Transition to testing 3D performance benchmarks."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0039",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Discusses Sponza benchmark results under recording."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0040",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Analyses controller benchmarks and heavier 3D maps."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0041",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Gives concrete frame rate results for Tesserite project."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0042",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Disclaimers regarding non-technical nature of tests."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0043",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Lists general utilities used for side projects."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0044",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Talks about OBS Studio setup and familiar Windows feel."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0045",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Introduces Kdenlive for video editing."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0046",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Compares Kdenlive editing experience directly to Premiere."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0047",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Mentions render performance limits and system stability."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0048",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Introduces 3D printing software compatibility."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0049",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Shows Cura working on the Steam Deck."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0050",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Compares Chrome and Firefox performance and bugginess."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0051",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Explains why Firefox is preferred for media playback."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0052",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Briefly covers Blender performance limits."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0053",
+    "label": "CUT",
+    "confidence": 0.63,
+    "rationale": "Low-information segment mentioning Discord and Spotify briefly."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0054",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Breaks down physical hardware setup and dock choice."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0055",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Details dual-monitor goals and secondary screen use."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0056",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Describes the monitor, keyboard, and mouse specs."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0057",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Mundane footage pointing at individual port cables."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0058",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Explains video capture hardware and micro setup."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0059",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Presents life situation motivation for smaller setup."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0060",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Highlights portable aspects of the Steam Deck setup."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0061",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Shares funny confession about researching purchase options."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0062",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Overly repetitive narration about purchase justifications."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0063",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Highlights doubts regarding switching main machines."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0064",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Compares specs to previous desktop rig."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0065",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Compares Linux experience favorably to bloated Windows."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0066",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Covers handheld gaming experience comparisons."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0067",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Praises Cyberpunk performance on the OLED screen."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0068",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Redundant statements on framerate and YouTube searches."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0069",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Starts the important drawbacks section."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0070",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Describes docked sleep-to-desktop bug."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0071",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Gives solution to sleep issue and mentions printers."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0072",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Details drag-and-drop web browser bugs."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0073",
+    "label": "CUT",
+    "confidence": 0.68,
+    "rationale": "Unnecessary visual demonstration of basic drag-and-drop."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0074",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Covers 4K scaling issues when switching monitors."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0075",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Discusses details of scaling script workarounds."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0076",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Suggests specific system settings scale workaround."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0077",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Recalls system crash during extreme multi-monitor test."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0078",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Redundant summarization of cons list."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0079",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Balances review by comparing to OS alternatives."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0080",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Transitions to gaming performance section."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0081",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "OLED advantages for playing Cyberpunk 2077."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0082",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Evaluates Baldur's Gate 3 on controller."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0083",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Analyzes CS2 performance on desktop resolution."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0084",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Explains a specific mouse lag issue at 4K."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0085",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Offers fix for mouse lag and moves to Rocket League."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0086",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Evaluates Path of Exile across desktop and handheld."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0087",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Mentions frame drops and stutters in desktop PoE."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0088",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Details remote play setup performance."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0089",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Discusses Zelda emulation testing."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0090",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Compares emulation visual quality to native Switch."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0091",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Summarizes positive gaming convenience of the system."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0092",
+    "label": "KEEP",
+    "confidence": 0.73,
+    "rationale": "Mentions PS5 console gathering dust."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0093",
+    "label": "KEEP",
+    "confidence": 0.75,
+    "rationale": "Concludes that Steam Deck is the best handheld."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0094",
+    "label": "KEEP",
+    "confidence": 0.72,
+    "rationale": "Begins final wrap-up thoughts."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0095",
+    "label": "KEEP",
+    "confidence": 0.74,
+    "rationale": "Advises caution for different user workflows."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0096",
+    "label": "KEEP",
+    "confidence": 0.71,
+    "rationale": "Closes the review on his personal future setups."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0097",
+    "label": "CUT",
+    "confidence": 0.63,
+    "rationale": "Standard generic YouTube call-to-action outro."
+  },
+  {
+    "segment_id": "P_Og8f8xvyg_0098",
+    "label": "CUT",
+    "confidence": 0.65,
+    "rationale": "Abrupt final sign-off clip."
+  }
+]

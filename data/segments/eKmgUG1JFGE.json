@@ -1,0 +1,156 @@
+[
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0000",
+    "start": 0.0,
+    "end": 8.0,
+    "transcript": "There's a question that's been on my mind since I started making games and writing a book about playdate development."
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0001",
+    "start": 8.0,
+    "end": 16.0,
+    "transcript": "That question is, how much faster is using the C programming language than Lua? In Rust and"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0002",
+    "start": 16.0,
+    "end": 24.0,
+    "transcript": "other game programming libraries, there's this thing called BunnyMark, which is a benchmark to see how many bunnies can you show on screen bouncing"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0003",
+    "start": 24.0,
+    "end": 32.0,
+    "transcript": "around. This is showing the Tetra version, which is a Rust game programming library that uses SDL3."
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0004",
+    "start": 32.0,
+    "end": 40.0,
+    "transcript": "I get about 55 ,000 bunnies before I start dropping frames. So I built a version of that in Lua"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0005",
+    "start": 40.0,
+    "end": 48.0,
+    "transcript": "and in C. Here you'll see the Lua version. I'm spawning bunnies, 10 in each button press, and it's"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0006",
+    "start": 48.0,
+    "end": 56.0,
+    "transcript": "increasing and increasing until frames start to drop at around 210 bunnies on this recording. So you can kind of see, oh, okay,"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0007",
+    "start": 56.0,
+    "end": 64.0,
+    "transcript": "that's the threshold, the upper threshold, until we start dropping frames. Now I went ahead and coded the same game"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0008",
+    "start": 64.0,
+    "end": 72.0,
+    "transcript": "with as much as the same in C, which we'll see in a moment with the bunnies starting to spawn."
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0009",
+    "start": 72.0,
+    "end": 80.0,
+    "transcript": "You'll quickly see that we surpass the upper limit of stability with Lua, which was"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0010",
+    "start": 80.0,
+    "end": 88.0,
+    "transcript": "around 200 bunnies or so in the recording. Now we're at 300, 360, surpassing 400, and we're still at a steady"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0011",
+    "start": 88.0,
+    "end": 96.0,
+    "transcript": "330 frames per second. So you can already tell, wow, it seems really more efficient. But everyone knew that, right? Like"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0012",
+    "start": 96.0,
+    "end": 104.0,
+    "transcript": "that's nothing particularly revelatory. But here we're starting to see some frames drop. So around 650,"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0013",
+    "start": 104.0,
+    "end": 112.0,
+    "transcript": "660 on the recording is what's stable. When I'm not recording this, it performs a bit better. So you can see the results here,"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0014",
+    "start": 112.0,
+    "end": 120.0,
+    "transcript": "which is that it's about, C is about three and a half times faster than Lua."
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0015",
+    "start": 120.0,
+    "end": 128.0,
+    "transcript": "And this is, in my opinion, really impressive for Lua, right? It's really"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0016",
+    "start": 128.0,
+    "end": 136.0,
+    "transcript": "well optimized on Playdate and a great candidate for making games with it. If you know you're going to do something that you need"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0017",
+    "start": 136.0,
+    "end": 144.0,
+    "transcript": "performance, well, then C is the obvious choice for your Playdate game. But if you're writing optimized Lua, it can take you pretty far. Thanks"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0018",
+    "start": 144.0,
+    "end": 152.0,
+    "transcript": "for watching. The source for the benchmarks, the PD benchmark, or what I call PD bunny mark, is"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0019",
+    "start": 152.0,
+    "end": 160.0,
+    "transcript": "up on GitHub for free and open source. So yeah, go ahead and check that out if you're curious and just thought I'd like to know how"
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0020",
+    "start": 160.0,
+    "end": 168.0,
+    "transcript": "much faster is C than Lua for Playdate game development. Turns out it's about three and a half times faster. Thanks."
+  },
+  {
+    "video_id": "eKmgUG1JFGE",
+    "segment_id": "eKmgUG1JFGE_0021",
+    "start": 168.0,
+    "end": 168.268,
+    "transcript": ""
+  }
+]

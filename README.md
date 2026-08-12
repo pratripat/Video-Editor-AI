@@ -121,29 +121,38 @@ while keeping the creator in control through an interactive editing timeline.
 Stage 1 turns a raw video into three artifacts later stages build on:
 
 1. **Metadata** — duration, fps, resolution, codec, file size (via `ffprobe`)
-2. **Audio** — mono 16 kHz WAV, deliberately in the exact format Whisper (Stage 2) expects
+2. **Audio** — mono 16 kHz WAV, deliberately in the exact format Whisper expects
 3. **Segments** — a naive fixed-interval segment list (`data/segments/{video_id}.json`)
 
 ### Requirements
 
 - Python 3.10+ with `pip install -r requirements.txt`
 - FFmpeg + ffprobe on PATH
+- `faster-whisper` (only needed for the `--transcribe` step; CPU works, GPU faster)
 
 ### Run end-to-end
 
 ```bash
-# drop a video in data/raw/, then:
+# Stage 1 only (fast, no GPU/model needed):
 python -m src.pipeline data/raw/my_video.mp4
+
+# Stage 1 + Stage 2 (Whisper transcription, aligned onto segments):
+python -m src.pipeline data/raw/my_video.mp4 --transcribe
+
+# Re-transcribe even if a cached raw transcript exists:
+python -m src.pipeline data/raw/my_video.mp4 --transcribe --force-transcribe
 
 # or in a Colab cell / script:
 from src.pipeline import run_pipeline
-summary = run_pipeline("data/raw/my_video.mp4")
+summary = run_pipeline("data/raw/my_video.mp4", transcribe=True)
 ```
 
-Outputs land in `data/audio/` (WAV) and `data/segments/` (JSON). Config lives in
-`configs/config.yaml` (segment length, sample rate, output dirs). A video with no
-audio track fails with a clear error instead of a crash. No scene detection yet —
-that's a deliberate later upgrade.
+Outputs land in `data/audio/` (WAV), `data/segments/` (JSON), and — with
+`--transcribe` — `data/transcripts/{video_id}_raw.json` (Whisper's native
+output, cached). The segment file accumulates fields: Stage 2 adds a
+`transcript` field (empty string for silent/dead-air segments — a valid,
+expected case). A video with no audio track fails with a clear error. No scene
+detection or transcript-aware segmentation yet — deliberate later upgrades.
 
 ### Tests
 
@@ -151,9 +160,11 @@ that's a deliberate later upgrade.
 python -m pytest
 ```
 
-22 tests cover segmentation math (evenly divisible / remainder / very short /
-fractional durations), metadata extraction, and 16 kHz mono WAV verification.
-Ingest/audio tests mock ffprobe/ffmpeg; one integration test generates a real
+38 tests cover segmentation math (evenly divisible / remainder / very short /
+fractional durations), metadata extraction, 16 kHz mono WAV verification,
+transcript→segment alignment (word-midpoint bucketing, boundary-spanning
+chunks, silence → empty string), and transcription caching. Ingest/audio tests
+mock ffprobe/ffmpeg and the Whisper model; one integration test generates a real
 video and runs the full pipeline (auto-skips if ffmpeg is missing).
 
 ### Repo layout
@@ -162,9 +173,11 @@ video and runs the full pipeline (auto-skips if ffmpeg is missing).
 src/ingest.py         ffprobe metadata extraction
 src/audio_extract.py  ffmpeg -> mono 16 kHz WAV
 src/segment.py        fixed-interval segmentation (pure math)
-src/pipeline.py       orchestration + CLI
+src/transcribe.py     faster-whisper transcription + raw transcript cache
+src/align.py          align Whisper chunks onto fixed segments (by word midpoint)
+src/pipeline.py       orchestration + CLI (--transcribe flag)
 src/utils.py          path/config/logging helpers
-configs/config.yaml   pipeline config
+configs/config.yaml   pipeline config (incl. whisper model size/language)
 tests/                test suite
 ```
 

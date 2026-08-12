@@ -1,0 +1,134 @@
+[
+  {
+    "segment_id": "eKmgUG1JFGE_0000",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Clear and engaging introduction that poses the main question of the video."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0001",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Explains the methodology of benchmarking using C and Lua."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0002",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Introduces the BunnyMark benchmark concept and its application here."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0003",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Demonstrates the baseline BunnyMark demo on PC for comparison."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0004",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Explains how the benchmark is adapted to the Playdate in Lua and C."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0005",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Starts the Playdate Lua benchmark demo, showing real-time rendering."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0006",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Demonstrates the precise threshold where Lua starts dropping frames."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0007",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Concludes the Lua demo and transitions directly into the C implementation."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0008",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Sets up the C benchmark demo clearly."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0009",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Shows C immediately outperforming Lua's limits, providing immediate contrast."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0010",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Shows C handles double the bunnies of Lua while maintaining full frame rate."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0011",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Provides commentary on the efficiency difference between the two languages."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0012",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Shows C finally dropping frames at a much higher count, defining its limit."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0013",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Displays clean tabular results comparing stable bunny counts at different frame rates."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0014",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Gives the key takeaway from the benchmarking analysis."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0015",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Evaluates what this performance means practically for Playdate developers."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0016",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Discusses when to choose C over Lua based on performance needs."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0017",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Concludes the performance analysis and begins the outro of the video."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0018",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Directs the audience to the open source project repository on GitHub."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0019",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Shows the GitHub code structure and invites viewers to test it."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0020",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "A concise final wrap-up summarizing the answer to the main question."
+  },
+  {
+    "segment_id": "eKmgUG1JFGE_0021",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Empty trailing frames with no audio or content."
+  }
+]

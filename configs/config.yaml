@@ -1,4 +1,4 @@
-# Stage 1 pipeline configuration.
+# Stage 1/2 pipeline configuration.
 # Directory paths are relative to the repo root (resolved in src/utils.py).
 
 segment_length_seconds: 8
@@ -7,7 +7,39 @@ audio:
   sample_rate: 16000
   channels: 1
 
+# Whisper transcription (Stage 2).
+#   model_size: "small" or "medium" — small for iteration speed on Colab CPU,
+#               medium when you want accuracy and have a GPU.
+#   language:   "en" for speed/accuracy on English content. Set to None to
+#               auto-detect per audio, trading a bit of speed for generality
+#               (auto-detect adds a short language-detection pass and can pick
+#               the wrong language on very short clips).
+whisper_model_size: small
+whisper_language: en
+
+# Gemini weak-labeling (Stage 3).
+#   model:          fast, cheap multimodal model for KEEP/CUT labeling.
+#   max_video_seconds/max_video_mb: safety caps checked before upload. Verified
+#                   against Google's current docs (2026): File API allows up to
+#                   2GB/file; 1M-context models take ~1h video at default media
+#                   resolution (~45min with audio on 2.5 Flash). Caps here are
+#                   conservative — bump when docs move. Videos over a cap are
+#                   skipped with a clear warning (chunking is out of scope).
+gemini:
+  model: gemini-3.5-flash
+  max_video_seconds: 3600
+  max_video_mb: 2048
+
+# Labels (Stage 3).
+# Weak and hand labels are kept in separate files, never merged: weak labels
+# train Stage 4's baseline, hand labels are the eval ground truth.
+labels:
+  output_dir: data/labels
+  eval_sample_size: 40
+
 paths:
   raw_dir: data/raw
   audio_dir: data/audio
   segments_dir: data/segments
+  transcript_output_dir: data/transcripts
+

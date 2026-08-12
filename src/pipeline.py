@@ -1,10 +1,14 @@
-"""End-to-end Stage 1 pipeline: ingest -> audio extraction -> segmentation.
+"""End-to-end pipeline: ingest -> audio extraction -> segmentation -> (optional) transcription + alignment.
+
+Stage 1 steps (ingest/audio/segments) run by default with no GPU needed.
+Pass ``transcribe=True`` (or the ``--transcribe`` flag) to additionally run
+Whisper transcription and align it onto the fixed-interval segments (Stage 2).
 
 Runnable as a plain script (``python -m src.pipeline <video>``) and
 importable so the same call works inside a Colab cell:
 
     from src.pipeline import run_pipeline
-    summary = run_pipeline("path/to/video.mp4")
+    summary = run_pipeline("path/to/video.mp4", transcribe=True)
 """
 from __future__ import annotations
 
@@ -13,7 +17,8 @@ import json
 import logging
 from pathlib import Path
 
-from . import audio_extract, ingest, segment
+from . import align, audio_extract, ingest, segment
+from .transcribe import TranscriptionError, transcribe as run_transcription
 from .utils import (
     DEFAULT_CONFIG_PATH,
     PROJECT_ROOT,
@@ -27,8 +32,13 @@ from .utils import (
 logger = get_logger(__name__)
 
 
-def run_pipeline(video_path: str | Path, config: dict | None = None) -> dict:
-    """Run ingest -> audio extraction -> segmentation for one video.
+def run_pipeline(
+    video_path: str | Path,
+    config: dict | None = None,
+    transcribe: bool = False,
+    force_transcribe: bool = False,
+) -> dict:
+    """Run Stage 1 (ingest -> audio -> segments) and optionally Stage 2.
 
     Returns a JSON-serializable summary dict with metadata, output paths,
     and segment count. Raises the module-specific errors on failure.
@@ -73,6 +83,22 @@ def run_pipeline(video_path: str | Path, config: dict | None = None) -> dict:
         "audio_path": str(audio_path),
         "segments_path": str(segments_path),
     }
+
+    if transcribe:
+        transcript_dir = ensure_dir(
+            resolve_from_project_root(config["paths"]["transcript_output_dir"])
+        )
+        transcript_path = run_transcription(
+            audio_path,
+            model_size=config.get("whisper_model_size", "small"),
+            language=config.get("whisper_language"),
+            output_dir=transcript_dir,
+            force=force_transcribe,
+        )
+        align.enrich_video(metadata.video_id, segments_path, transcript_path)
+        summary["transcript_path"] = str(transcript_path)
+        summary["transcribed"] = True
+
     logger.info(
         "Pipeline complete: %s -> %d segments @ %.1fs each",
         metadata.video_id, len(segments), segment_length,
@@ -82,7 +108,7 @@ def run_pipeline(video_path: str | Path, config: dict | None = None) -> dict:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
-        description="Stage 1: video -> metadata + audio + fixed-interval segments"
+        description="video -> metadata + audio + segments (+ optional transcription)"
     )
     parser.add_argument("video", help="Path to the raw video file")
     parser.add_argument(
@@ -91,14 +117,30 @@ def main(argv: list[str] | None = None) -> None:
         help="Path to config.yaml (default: configs/config.yaml)",
     )
     parser.add_argument(
+        "--transcribe",
+        action="store_true",
+        help="Also run Whisper transcription + align onto segments (Stage 2)",
+    )
+    parser.add_argument(
+        "--force-transcribe",
+        action="store_true",
+        help="Re-run transcription even if a cached raw transcript exists",
+    )
+    parser.add_argument(
         "-v", "--verbose", action="store_true", help="Enable debug logging"
     )
     args = parser.parse_args(argv)
 
     setup_logging(logging.DEBUG if args.verbose else logging.INFO)
     try:
-        summary = run_pipeline(args.video, load_config(args.config))
-    except (ingest.VideoError, audio_extract.AudioExtractionError) as exc:
+        summary = run_pipeline(
+            args.video,
+            load_config(args.config),
+            transcribe=args.transcribe,
+            force_transcribe=args.force_transcribe,
+        )
+    except (ingest.VideoError, audio_extract.AudioExtractionError,
+            TranscriptionError) as exc:
         logger.error("%s", exc)
         raise SystemExit(1)
     print(json.dumps(summary, indent=2))
@@ -106,3 +148,4 @@ def main(argv: list[str] | None = None) -> None:
 
 if __name__ == "__main__":
     main()
+

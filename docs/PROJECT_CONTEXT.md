@@ -39,9 +39,9 @@ RAW VIDEO
 
 ## Development Stages (build in this order — do not skip ahead)
 
-1. **Video processing foundation** — ingest, audio extraction, naive temporal segmentation, FFmpeg editing primitives. *(current stage)*
-2. **Speech understanding** — Whisper transcription with timestamps, aligned to timeline.
-3. **Dataset creation tooling** — a labeling interface/script to mark segments KEEP/CUT, storing video_id, start, end, transcript, features, label.
+1. **Video processing foundation** — ingest, audio extraction, naive temporal segmentation, FFmpeg editing primitives. *(complete)*
+2. **Speech understanding** — Whisper transcription with timestamps, aligned to timeline. *(complete)*
+3. **Dataset creation tooling** — LLM weak-labeling (Gemini) for fast coverage + a small hand-labeled eval set to check it against. *(current stage)*
 4. **Baseline model** — Logistic Regression / Random Forest / XGBoost on hand-crafted features (audio stats, transcript embeddings, silence duration, motion, scene changes, speech rate). This is the benchmark every later model must beat.
 5. **Multimodal fusion model** — combine text + audio + video representations from pretrained frozen encoders; simple fusion first, temporal Transformer later.
 6. **Dead-air detection** — separate model distinguishing intentional pauses from unwanted dead air (context matters — a pause before a punchline is not dead air).
@@ -76,25 +76,37 @@ No original labeled dataset yet. Bootstrapping with raw/uncut footage sourced fr
 
 ## Current Status
 
-**Stage:** 1 — Video Processing Foundation, first implementation complete.
+**Stage:** 3 — Dataset Creation, weak labels done, hand-labeling pending.
 
-**Working (validated):**
-- `src/ingest.py` — ffprobe metadata extraction (duration, fps, resolution, codec, file size) with fail-fast validation.
-- `src/audio_extract.py` — FFmpeg → **mono 16 kHz WAV** (`pcm_s16le`), verified post-extraction by reading the WAV header; clean `NoAudioTrackError` for videos without audio.
-- `src/segment.py` — naive fixed-interval segmentation (default 8 s via `configs/config.yaml`), load-bearing segment schema `{video_id, segment_id (zero-padded), start, end}`, remainder kept without overshooting, gap-free boundaries guaranteed (single-pass boundary computation + `validate_segments` checker).
-- `src/pipeline.py` — orchestration + CLI (`python -m src.pipeline <video>`), also importable for Colab (`run_pipeline`).
-- `tests/test_pipeline.py` — 22 passing tests: segmentation math (evenly divisible / remainder / very short / fractional), mocked ffprobe/ffmpeg ingest+audio tests, plus a real end-to-end integration test against a generated video.
-- Validated on 3 generated samples: `sample_65s` (65 s → 9 segments, remainder segment `[64, 65]`), `sample_16s` (16 s → 2 exact segments), `sample_noaudio` (clean error). WAVs confirmed 16000 Hz / 1 ch / s16le by both the `wave` module and ffprobe.
+**Stage 1 — complete and validated on real data.** `src/ingest.py`, `src/audio_extract.py`, `src/segment.py`, `src/pipeline.py` (CLI orchestration) all working. 22/22 tests pass. Validated end-to-end on two real downloaded videos: a 168s 60fps AV1/webm file and a 785s 60fps h264/mkv file. Correct metadata, verified 16kHz/mono/pcm_s16le WAV audio, gap-free/non-overlapping/full-coverage segments with correct remainder handling.
 
-**Decisions locked in (carried from before + this session):**
-- Python-only pipeline for now (scripts/notebooks), FastAPI deferred until the pipeline works end-to-end.
-- Fixed-interval segmentation for Stage 1 (not scene-detection yet — deliberate later upgrade).
-- Audio extracted at 16 kHz mono WAV specifically because Whisper (Stage 2) expects it.
-- Subprocess + stdlib for ffprobe/ffmpeg (no `ffmpeg-python` dependency); only runtime dep is PyYAML (config parsing).
+**Stage 2 — complete and validated on real data.** `src/transcribe.py` (faster-whisper, `small` model, word-level timestamps cached, raw output never silently re-generated), `src/align.py` (re-buckets Whisper's native chunks onto the fixed segment boundaries by time overlap, splits chunks that span a boundary). 38/38 tests pass. Both real videos transcribed and aligned on CPU (~7 min for the 785s video). Confirmed working on real edge cases: empty transcript on a genuine dead-air segment (`P_Og8f8xvyg` `[24.0, 32.0]`) and on a tail remainder segment. **Known accepted limitation surfaced on real data:** fixed 8s boundaries cut mid-sentence (e.g. `eKmgUG1JFGE` segment 1 truncates "...writing a book about playdate devel..."). Flagged as the concrete case for revisiting transcript-aware segmentation later — not fixed now, intentionally.
+
+**Fixed segment schema (superset — each stage adds fields, never removes):**
+```json
+{"video_id": "vid001", "segment_id": "vid001_0007", "start": 42.0, "end": 52.0, "transcript": "..."}
+```
+Stored at `data/segments/{video_id}.json`. Audio at `data/audio/{video_id}.wav`. Raw Whisper output cached separately at `data/transcripts/{video_id}_raw.json`.
+
+**Stage 3 — tools complete and validated; both videos weak-labeled on real data.** `src/weak_label.py` (Gemini weak labeling, one API call per full video — video uploaded via Files API + full transcript + segment boundaries in the prompt, so segments are judged in whole-video context), `src/hand_label.py` (terminal tool for the owner's manual eval-labeling session), `src/label_agreement.py` (weak-vs-hand agreement, confusion, and weak-confidence-vs-correctness). 77/77 tests pass (API fully mocked for validation/retry/limits/caching; sampling + save/resume tested).
+
+Design decisions locked in: one Gemini call per full video (whole-video context, far cheaper than per-segment calls); weak labels and hand labels stored in separate files, never merged; hand-labeled eval set ~40 segments per video (~80 total), labeled manually by the owner; the number worth reporting is the **agreement rate between Gemini weak labels and hand labels** — it quantifies how much to trust weak labels before training Stage 4's baseline on them. Explicitly not the deployed system — weak labels bootstrap Stage 4/5 training, they don't replace the ML pipeline.
+
+- **Weak-labeling ran on both real videos (model `gemini-3.5-flash`, API key from `.env`):**
+  - `eKmgUG1JFGE`: 22/22 segments — 21 KEEP, 1 CUT. Schema-validated.
+  - `P_Og8f8xvyg`: 99/99 segments — 81 KEEP, 18 CUT. Schema-validated.
+  - Raw API responses cached to `data/labels/{video_id}_raw_response.json`; validated output to `data/labels/{video_id}_weak.json`.
+  - Notes: `gemini-2.5-flash` is retired — switched to `gemini-3.5-flash` in config. File upload + processing for the 785s video took several minutes but completed; the 168s video was fast.
+- **Hand-labeling ready for the owner** (this step is the human's job): sampling verified on real data — `eKmgUG1JFGE` → all 22 segments (incl. dead-air tail `[168.0, 168.268]`); `P_Og8f8xvyg` → 40 of 99 (incl. dead-air `[24.0, 32.0]`). Commands: `python3 -m src.hand_label eKmgUG1JFGE` and `python3 -m src.hand_label P_Og8f8xvyg` (k=KEEP, c=CUT, s=skip, q=quit+saves; saves after every label, resumes). Preview the sample first with `--list`.
+- **Agreement report** runs once hand labels exist: `python3 -m src.label_agreement eKmgUG1JFGE P_Og8f8xvyg` → outputs `data/labels/agreement_report.json` (agreement rate, confusion matrix, mean weak confidence where agreed vs disagreed). This number decides how much Stage 4 trusts the weak-labeled training set.
+- **Secrets handling:** API key lives in `.env` (gitignored). Run with `set -a; source .env; set +a` before Python commands that need it.
+- Stage 1/2 status unchanged (complete + validated on real data, 38 tests rolled into the 77 above).
 
 **Not yet decided / open questions for next session:**
-- Exact segment length for fixed-interval segmentation (8 s set in config; tune once transcription is in place and boundaries can be transcript-aware).
-- Validation against the owner's real raw videos — the 3 generated samples above proved the pipeline, but 1–2 real files in `data/raw/` still need a run-through (`data/raw/`, `data/audio/`, `*.mp4`, `*.wav` are gitignored).
-- Whisper setup and transcript-aligned segmentation is the next stage (Stage 2), not started.
+- Whether Gemini's weak confidence correlates with correctness (answer arrives once hand labels exist and `label_agreement` runs — the report includes mean confidence for agreed vs disagreed segments).
+- Stage 4 baseline feature/model choices (audio stats, transcript embeddings, silence duration, motion, scene changes, speech rate; LogReg/RF/XGB; metrics).
+- Gemini API video length/size limits — not yet hit with current 2 test videos (168s, 785s), but will need a chunking strategy once videos get longer. Stage 3 code is written to make this swappable later, not solved now.
+- Exact segment length / transcript-aware segmentation — still deferred, now with a concrete real example motivating it.
+- Where additional sample videos will be sourced from as the project scales past 2 test files.
 
 *(Update this section after every work session so the next agent invocation has accurate state.)*

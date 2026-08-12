@@ -1,0 +1,695 @@
+[
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0000",
+    "start": 0.0,
+    "end": 8.0,
+    "transcript": "I'm currently using my Steam Deck as my main game development machine, as well as my main PC. You are so dumb! You are really dumb! And all in all,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0001",
+    "start": 8.0,
+    "end": 16.0,
+    "transcript": "this part has been a good experience for me. I'm able to do what I need for my day -to -day activities, as well as my game development needs. Anyone else doing this? Comment if"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0002",
+    "start": 16.0,
+    "end": 24.0,
+    "transcript": "you are!"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0003",
+    "start": 24.0,
+    "end": 32.0,
+    "transcript": ""
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0004",
+    "start": 32.0,
+    "end": 40.0,
+    "transcript": "I got myself a 512GB all -in -steam deck, and after using it two and a half months I can tell you, yes, it is a PC,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0005",
+    "start": 40.0,
+    "end": 48.0,
+    "transcript": "and SteamOS is a fully functional operating system that is based on Arch Linux. Some tools might need to be switched if you were a previous Mac or Windows user, but everything"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0006",
+    "start": 48.0,
+    "end": 56.0,
+    "transcript": "I needed was here in this Linux version. In this video I will address the tools I use for game development on SteamOS, my game development workflow on SteamOS,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0007",
+    "start": 56.0,
+    "end": 64.0,
+    "transcript": "I will do a very basic performance test on a couple of 3D projects in Godot to see how it performs. I will talk about other apps that I use for day -to -day activities on my Steam Deck,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0008",
+    "start": 64.0,
+    "end": 72.0,
+    "transcript": "also I will tell you what hardware I am using for my setup, I will also talk about from what hardware I switch to Steam Deck and how it compares, and I will do a very broad and"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0009",
+    "start": 72.0,
+    "end": 80.0,
+    "transcript": "superficial review on how my gaming has been on Steam Deck. And also I will address what drawbacks I have experienced using this Steam Deck as my main PC. This video might"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0010",
+    "start": 80.0,
+    "end": 88.0,
+    "transcript": "be kinda long because I got a lot to cover. I'm making this video because I was searching for this type of video when I was trying to switch to Steam Deck. The problem was I didn't find"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0011",
+    "start": 88.0,
+    "end": 96.0,
+    "transcript": "anyone using it as their main machine, just some experiments where people are using Steam Deck as their main machine for a week or so. Maybe it exists, but I didn't find it."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0012",
+    "start": 96.0,
+    "end": 104.0,
+    "transcript": "So here goes, so let me start with the most important thing for me, the game development tools I use on my Steam Deck. I still use Unity for my main job, but for my personal use I"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0013",
+    "start": 104.0,
+    "end": 112.0,
+    "transcript": "decided to switch to Godot. Godot 4 .2 in my case to be specific, it runs"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0014",
+    "start": 112.0,
+    "end": 120.0,
+    "transcript": "great, and I have not really experienced any issues with it. Starts fast as always, and feels the same as it was on my Windows machine. I mostly do 2D games,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0015",
+    "start": 120.0,
+    "end": 128.0,
+    "transcript": "so the performance is not an issue at all, but I will test 3D performance later in the video. Asperate is my main tool I use for the art. The game I'm making is pixel art base,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0016",
+    "start": 128.0,
+    "end": 136.0,
+    "transcript": "and most of my small Game Jam projects serve as well. Everything works as expected, and I feel no difference from Windows or Micro regarding the workflow. The Asperate was"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0017",
+    "start": 136.0,
+    "end": 144.0,
+    "transcript": "not natively available on Arch Linux based OS, but it was available on Steam. Only drawback that I am experiencing is that I can't open the file directly,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0018",
+    "start": 144.0,
+    "end": 152.0,
+    "transcript": "I need to open Asperate and then open the file. And also keep in mind that the Asperate is emulated using Proton, so it will have Windows file structure which you"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0019",
+    "start": 152.0,
+    "end": 160.0,
+    "transcript": "will need to access Steam Deck's folder when saving files. But that doesn't bother me too much personally, but you can always use LibraSprite that is free and open source and is"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0020",
+    "start": 160.0,
+    "end": 168.0,
+    "transcript": "available on the Discover Store. It's almost the same as Asperate. Previously Asperate was open source, and this LibraSprite was maintained and developed by the previous"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0021",
+    "start": 168.0,
+    "end": 176.0,
+    "transcript": "Asperate open source community. We interrupt this program to bring you some news about the LibraSprite. I just found out while"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0022",
+    "start": 176.0,
+    "end": 184.0,
+    "transcript": "editing this video that LibraSprite was kind of glitchy for me, and I found out that it was only on 4K resolution. When I switched back to Full HD or reduced the"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0023",
+    "start": 184.0,
+    "end": 192.0,
+    "transcript": "screen size, it was all good. So my suggestion is if you have a Full HD monitor you can try, but better use the Steam's Asperate if you can."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0024",
+    "start": 192.0,
+    "end": 200.0,
+    "transcript": "Krita is my go -to open source alternative for Photoshop. I personally like it much better than GIMP and I feel it resembles Photoshop much more, but you can still get GIMP."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0025",
+    "start": 200.0,
+    "end": 208.0,
+    "transcript": "Krita is a great and recommended tool and I was using it also with my Windows machine. For version control I used to use Source 3 and Bitbucket. Unfortunately Source"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0026",
+    "start": 208.0,
+    "end": 216.0,
+    "transcript": "3 is only available for Windows or Mac. The first thing that I found was Gitcracking. The UI was very nice and everything seemed fine. I connected my Bitbucket"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0027",
+    "start": 216.0,
+    "end": 224.0,
+    "transcript": "account and found out that you have to pay $2 if you want to use private repositories. And I wasn't about to do that using all open source or free software."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0028",
+    "start": 224.0,
+    "end": 232.0,
+    "transcript": "I found a tool named GitiApp. It was pretty nice. I had to create app password on Bitbucket to use it with GitiApp. There also is a small nuisance with this that I have to"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0029",
+    "start": 232.0,
+    "end": 240.0,
+    "transcript": "enter the password every time I push changes to Bitbucket. A bit later I found out called GitNoodle and this application's UI was much better. So I'm currently using this"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0030",
+    "start": 240.0,
+    "end": 248.0,
+    "transcript": "one with the same app password I created in Bitbucket. Note that my needs are very simple. I have one branch where I push all my changes or revert to previous version if something went"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0031",
+    "start": 248.0,
+    "end": 256.0,
+    "transcript": "wrong. For screenshots and screenshot editing I found case nib. This works fine. So everything that I need for game"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0032",
+    "start": 256.0,
+    "end": 264.0,
+    "transcript": "development is here and I don't feel that I'm missing anything when I'm making the game. There are some minor cons and I will address them later in the video. About my game development workflow"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0033",
+    "start": 264.0,
+    "end": 272.0,
+    "transcript": "on Steam Deck. Basically it's very simple. Depending on if I was playing last or using the desktop mode I either plug it in the dock or just wake it up if it's"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0034",
+    "start": 272.0,
+    "end": 280.0,
+    "transcript": "already docked. The sleep mode is actually very nice. You can put it to sleep while gaming and resume instantly. The same goes for desktop mode and work."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0035",
+    "start": 280.0,
+    "end": 288.0,
+    "transcript": "Since I wanted to do a basic performance test for Godot on my Steam Deck I found this Godot benchmark project on GitHub. And so I ran it."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0036",
+    "start": 288.0,
+    "end": 296.0,
+    "transcript": "The part where I solved its struggle visually was the part where 2000 rigid bodies collided. This happened for 2D as well as 3D. The rest of it rendered fine. And here you can see"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0037",
+    "start": 296.0,
+    "end": 304.0,
+    "transcript": "the full benchmark logs and feel free to pause and read it in detail if you like. Also"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0038",
+    "start": 304.0,
+    "end": 312.0,
+    "transcript": "I tested a couple of 3D projects just to see what the frame rate would be like. I did a simple FPS counter to each of them to see what FPS I would get. The first one"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0039",
+    "start": 312.0,
+    "end": 320.0,
+    "transcript": "I tried the classic sponsor and it got me like 80 frames. When I turned off OBS studio for recording I got like plus 20 frames. You can see it here. I also ran"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0040",
+    "start": 320.0,
+    "end": 328.0,
+    "transcript": "GD Quest 3rd person controller. This got 40 frames while recording and 60 while not. Then I tried Tesserite Reflection Map project. This was the projects team that"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0041",
+    "start": 328.0,
+    "end": 336.0,
+    "transcript": "struggled with the most. This has a lot of lights, reflections and so on. And this got me like 28 frames on average. So this was a very basic non -technical performance test"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0042",
+    "start": 336.0,
+    "end": 344.0,
+    "transcript": "that I was able to do with my skillset and my knowledge. And this is probably not the optimal way to test it. If you are more of a technical person just read through the benchmarks I provided previously."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0043",
+    "start": 344.0,
+    "end": 352.0,
+    "transcript": "Now about the other apps that I use for my Steam Deck desktop mode. We have called for web development as I occasionally might get a side project here and there. FileZilla for FTP"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0044",
+    "start": 352.0,
+    "end": 360.0,
+    "transcript": "needs and put it for my SSH terminal. OBS studio for screen recording, YouTube and streaming purposes. If you're familiar with the software on Windows you should feel"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0045",
+    "start": 360.0,
+    "end": 368.0,
+    "transcript": "right at home. And here it is running on my small screen while I'm recording. For video editing I chose KeyDN Live and I will tell you about it after I finish editing"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0046",
+    "start": 368.0,
+    "end": 376.0,
+    "transcript": "this video. I have finished my editing with KeyDN Live for this video and it has been fine. I've used Adobe Premiere before and I had no problems switching"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0047",
+    "start": 376.0,
+    "end": 384.0,
+    "transcript": "to this. For me it was even simpler and I liked the animation system much more. The rendering took a bit longer than it did on my previous machine. And one time I was"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0048",
+    "start": 384.0,
+    "end": 392.0,
+    "transcript": "doing other tasks while rendering and managed to hang the system and needed a hard reset. One of the things that I was worried about when getting the Steam Deck was 3D printing"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0049",
+    "start": 392.0,
+    "end": 400.0,
+    "transcript": "because I have this boy here. But turns out everything works fine, Cora is available and I have not experienced any problems with it. For"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0050",
+    "start": 400.0,
+    "end": 408.0,
+    "transcript": "web browsing I used to use Chrome, but Firefox thus far has been a much smoother experience on my Steam Deck. With Chrome I had a bunch of bugs on YouTube, Udemy and"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0051",
+    "start": 408.0,
+    "end": 416.0,
+    "transcript": "some other websites. Hopefully the updates will fix it. But for now Firefox is just fine for me. Also occasionally I use Blender if I need to convert any 3D models"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0052",
+    "start": 416.0,
+    "end": 424.0,
+    "transcript": "or something like that. This also runs fine for me but don't quote me on this one. Because it does well the things that I needed to do, but I'm not sure how it would perform on advanced"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0053",
+    "start": 424.0,
+    "end": 432.0,
+    "transcript": "3D modeling or movie production. I also use Discord for Discord stuff and Spotify for Spotify stuff. So regarding the hardware"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0054",
+    "start": 432.0,
+    "end": 440.0,
+    "transcript": "the main thing I use is this JSogs dock. I chose it over the Steam Deck's original dock because it had two display inputs. It had DisplayPort and"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0055",
+    "start": 440.0,
+    "end": 448.0,
+    "transcript": "HDMI. I wanted to be able to connect two monitors in the future. And thus far it works fine. I use Steam Deck as my secondary screen for YouTube. I also have this"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0056",
+    "start": 448.0,
+    "end": 456.0,
+    "transcript": "32 inch 4K Philips monitor. I also have this keychrome keyboard and a basic log attached mouse. And this is how"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0057",
+    "start": 456.0,
+    "end": 464.0,
+    "transcript": "the dock is connected. The dock is plugged into the Steam Deck. Here's the power cable, HDMI, keyboard, mouse, Ethernet. For recording I get this basic"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0058",
+    "start": 464.0,
+    "end": 472.0,
+    "transcript": "capture card, M50 camera and this Rode NT USB mic. And this is basically how my everyday setup looks."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0059",
+    "start": 472.0,
+    "end": 480.0,
+    "transcript": "Now why I switched and from what hardware I switched? I switched apartments and now I live in a smaller space when I'm waiting for my house to be built. The PC and 233 inch"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0060",
+    "start": 480.0,
+    "end": 488.0,
+    "transcript": "monitors were just too big for my current situation. This Steam Deck is affordable, all -purpose device for me is great at this situation. I also can easily go to another room and"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0061",
+    "start": 488.0,
+    "end": 496.0,
+    "transcript": "connect it to my wife's monitor when my son is going to bed. And basically just take the device with all my stuff everywhere I go. But truthfully, the real reason is I saw PS"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0062",
+    "start": 496.0,
+    "end": 504.0,
+    "transcript": "Portal. Then I just went on a research rabbit hole for two days. I was trying to find reasons to buy it,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0063",
+    "start": 504.0,
+    "end": 512.0,
+    "transcript": "convinced myself it was a good idea so I thought maybe I replaced my PC and free up some space and use the Steam Deck for everything. And so I did. I was really not sure"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0064",
+    "start": 512.0,
+    "end": 520.0,
+    "transcript": "it would work, as in if the Steam Deck would be capable to be my main machine. But it did and here I am. My previous PC had Ryzen 5,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0065",
+    "start": 520.0,
+    "end": 528.0,
+    "transcript": "1600X, 1060 GT 6GB video card and 16 RAM. And the Steam Deck hardware compares pretty good to it. The desktop mode seems to run"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0066",
+    "start": 528.0,
+    "end": 536.0,
+    "transcript": "great and doesn't have all the bloated doodoo that Windows has. The gaming in handheld 720p felt about the same as it"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0067",
+    "start": 536.0,
+    "end": 544.0,
+    "transcript": "did on my full HD setup. And some games like Cyberpunk felt and looked better on the Steam Deck. This is probably because the Steam Deck has a very nice OLED screen with"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0068",
+    "start": 544.0,
+    "end": 552.0,
+    "transcript": "90Hz refresh rate. For full HD, desktop mode, the games felt like 20 frames slower than my previous setup, only try the few so don't quote me on this one. And search for"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0069",
+    "start": 552.0,
+    "end": 560.0,
+    "transcript": "YouTube videos on frame comparison if you're interested. So now let's talk about the drawbacks I experienced. The first thing is when the Steam Deck is docked and falls asleep in the desktop"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0070",
+    "start": 560.0,
+    "end": 568.0,
+    "transcript": "mode, I plug it out and after I plug it out, I turn it on, it doesn't switch to the Steam Deck's desktop. This has happened for me in the desktop as well as the gaming"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0071",
+    "start": 568.0,
+    "end": 576.0,
+    "transcript": "mode. But now I learned that I need to wake it up and only then unplug it. Setting up a printer on Steam Deck looks like this. I assume there might be an easier way, but"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0072",
+    "start": 576.0,
+    "end": 584.0,
+    "transcript": "I haven't found it yet. I'm not sure how this goes because I have not set up a printer on my Steam Deck yet. For some websites, dragging and dropping didn't work. For example, I couldn't add an"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0073",
+    "start": 584.0,
+    "end": 592.0,
+    "transcript": "attachment on Gmail and on some other sites as well. Some work though. Another thing is 4K to full HD. I mostly use 4K monitor and I have scaled"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0074",
+    "start": 592.0,
+    "end": 600.0,
+    "transcript": "icon sizes, start menu size, global scale and as well as the font size to fit the 4K display. When I plug the deck into full HD display, everything looks"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0075",
+    "start": 600.0,
+    "end": 608.0,
+    "transcript": "big. I probably need to create a script that switches these options when I plug it into HD display and back to 4K. It's not like it's not usable, just doesn't look that good."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0076",
+    "start": 608.0,
+    "end": 616.0,
+    "transcript": "I usually keep the scale at 125%. It is great on 4K display and it's ok on full HD as well. And of course there's the switching from gaming to"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0077",
+    "start": 616.0,
+    "end": 624.0,
+    "transcript": "desktop mode, but it's relatively fast so it's all good. Also I was able to hang the device and needed a hard reset because I simultaneously used 3 monitors,"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0078",
+    "start": 624.0,
+    "end": 632.0,
+    "transcript": "played a game on one, watched Twitch stream on another and on third I showed my son a YouTube video. So all in all for me, these are not big things or deal breakers."
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0079",
+    "start": 632.0,
+    "end": 640.0,
+    "transcript": "I could give you a similar or longer list for Windows and Mac since I've used both quite a lot. So maybe some of these are deal breakers for you, but they are not for me. If you"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0080",
+    "start": 640.0,
+    "end": 648.0,
+    "transcript": "also use Steam Deck desktop mode and experience some drop decks, please comment. I'll just quickly run through how my gaming has been on Steam Deck. I played some cyberpunk and it"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0081",
+    "start": 648.0,
+    "end": 656.0,
+    "transcript": "looked awesome. It also has a specific Steam Deck graphics setting. With this I felt it looked and played better than on my PC and I think most of the credit goes to Steam Deck's 90Hz"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0082",
+    "start": 656.0,
+    "end": 664.0,
+    "transcript": "OLED display. I also played some Baldur's Gate 3, which I thought would be impossible to play on controller, but turns out it was ok. I also played a couple of"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0083",
+    "start": 664.0,
+    "end": 672.0,
+    "transcript": "CS2 games with my colleague. I played them on desktop mode on full HD. It ran up to 100 frames. Only problem for me was when the monitor was"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0084",
+    "start": 672.0,
+    "end": 680.0,
+    "transcript": "in a 4K resolution and I ran the game in full HD, light mouse movements weren't registering. The only fix for this was to switch the monitor resolution to full HD"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0085",
+    "start": 680.0,
+    "end": 688.0,
+    "transcript": "and then run CS2 in full HD as well. Also played some rocket league cross -platform with PS5. As expected it ran nice and smooth. Played some pad of"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0086",
+    "start": 688.0,
+    "end": 696.0,
+    "transcript": "exile on it, on desktop mode as well as on handheld mode. Not a fan how it ran on desktop mode, but I liked it in handheld mode. On desktop mode occasionally I felt some latency"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0087",
+    "start": 696.0,
+    "end": 704.0,
+    "transcript": "issues, some frame drops and some stutters. I played some enter the gungeon, I played some rotator, to have some inspiration for the game I'm making and I also have played some"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0088",
+    "start": 704.0,
+    "end": 712.0,
+    "transcript": "remote PS5 using Chitaki and the best experience was achieved when the PS5 used wired Ethernet. So I had a friend that had a friend who"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0089",
+    "start": 712.0,
+    "end": 720.0,
+    "transcript": "owned Legend of Zelda Tears of Kingdom on their Switch, so he agreed to temporarily dump the game and tested how it runs on Steam Deck. We tried using Gamewood Deck"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0090",
+    "start": 720.0,
+    "end": 728.0,
+    "transcript": "to run it, everything ran fine and he said that it even looked better than on his Switch, because sometimes for him the visual quality would drop on his Switch because of the dynamic"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0091",
+    "start": 728.0,
+    "end": 736.0,
+    "transcript": "resolution. And all in all I like this experience, I'm able to just pull it out while my son is watching a cartoon and squeeze in a quick gaming session. And with this I"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0092",
+    "start": 736.0,
+    "end": 744.0,
+    "transcript": "somehow get more time to game, but don't feel like I'm wasting too much actual time. Since I got the Steam Deck, PlayStation 5 has been mostly off, just some usual NBA"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0093",
+    "start": 744.0,
+    "end": 752.0,
+    "transcript": "2K games with my friend and some MK1 matches. For me who also has PS5 gaming on Steam Deck is fine, even in my opinion this is the"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0094",
+    "start": 752.0,
+    "end": 760.0,
+    "transcript": "best handheld gaming device there is right now. Hopefully"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0095",
+    "start": 760.0,
+    "end": 768.0,
+    "transcript": "this video helps you to evaluate if you want to use Steam Deck as your main desktop. For me it works, it might not work for you, so make this decision with caution. And"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0096",
+    "start": 768.0,
+    "end": 776.0,
+    "transcript": "I'm also planning to get a regular PC once my house is done building and I can move in. Hopefully you found this video interesting, like if"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0097",
+    "start": 776.0,
+    "end": 784.0,
+    "transcript": "you did, dislike if you didn't, comment if you want to say something, this comment if you don't want to say anything, subscribe if you want to see more of my content, and subscribe if"
+  },
+  {
+    "video_id": "P_Og8f8xvyg",
+    "segment_id": "P_Og8f8xvyg_0098",
+    "start": 784.0,
+    "end": 785.468,
+    "transcript": "you don't. Bye!"
+  }
+]

@@ -9,6 +9,11 @@ venv/
 # Notebook checkpoints
 .ipynb_checkpoints/
 
+# Secrets — never commit API keys
+.env
+.env.*
+!.env.example
+
 # Media / extracted audio — never commit
 *.mp4
 *.mov
