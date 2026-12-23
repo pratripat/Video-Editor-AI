@@ -1,4 +1,4 @@
-"""Gemini weak-labeling: one API call per full video -> KEEP/CUT for every segment.
+"""Gemini weak-labeling: KEEP/CUT for every segment of a video.
 
 Weak labels are a data-generation tool, NOT the deployed system: they
 bootstrap Stage 4/5 model training. They are stored in a separate file from
@@ -6,20 +6,27 @@ hand labels (see label_agreement.py) so "cheap approximate label" and
 "ground truth" can never silently blend.
 
 Design constraints (from PROJECT_CONTEXT.md, Stage 3 approach):
-- One ``generate_content`` call per video, not per segment. The video file is
-  uploaded via the Files API and passed alongside the full transcript +
-  segment boundaries, so the model can judge a segment relative to the whole
-  video's context (a segment is interesting or not relative to its neighbors,
-  which is lost if segments are sent in isolation).
-- LLM structured output is NOT guaranteed correct, so the response is
-  validated rigorously (every segment_id exactly once, labels exactly
+- One ``generate_content`` call per video WHEN THE VIDEO FITS THE SIZE CAP.
+  Short videos go through a single call: the video file is uploaded via the
+  Files API and passed alongside the full transcript + segment boundaries, so
+  the model can judge a segment relative to the whole video's context.
+- Videos OVER the free-tier File API size cap (2GiB hard limit; chunking cap
+  configured at 1.5GiB for margin) are chunked transparently by
+  ``chunk_video.py``: stream-copy chunks aligned to segment boundaries, one
+  Gemting call per chunk. Each chunk's prompt includes its transcript slice
+  and the *rolling summary* emitted by the previous chunk (approximates
+  whole-video context — an accepted, documented tradeoff). Merged output is
+  schema-identical to the unchunked case.
+- LLM structured output is NOT guaranteed correct, so responses are validated
+  rigorously (every segment_id exactly once per call, labels exactly
   KEEP/CUT, confidence a float in [0,1]) and retried once with a corrective
   message. Double failure fails loudly with a report of what's wrong — never
-  silently drop or guess segments.
-- Raw response and validated output are cached separately; the raw response
-  is kept for debugging prompt issues later.
-- Videos over Gemini's current limits are skipped with a clear warning
-  (chunked weak-labeling for long videos is explicitly out of scope).
+  silently drop or guess segments. The merged chunked output is re-validated
+  against the full segment list (catches chunk-boundary artifacts).
+- Raw per-call responses are cached separately (per-chunk for chunked runs)
+  for debugging prompt issues later.
+- Basic retry-with-backoff on HTTP 429 (rate limit): chunking means several
+  calls per video and free-tier limits are easy to hit in a row.
 """
 from __future__ import annotations
 
@@ -29,6 +36,8 @@ import re
 import time
 from pathlib import Path
 
+from . import chunk_video
+from .chunk_video import DEFAULT_CHUNK_SIZE_CAP_BYTES, ChunkPlan
 from .utils import get_logger
 
 logger = get_logger(__name__)
@@ -40,23 +49,63 @@ except ImportError:  # pragma: no cover - module importable w/o SDK for tests/ed
     genai = None
     types = None
 
-DEFAULT_MODEL = "gemini-2.5-flash"
+try:
+    import httpx
+except ImportError:  # pragma: no cover - httpx ships with the SDK
+    httpx = None
 
-# Safety caps checked before upload. Verified against Google's current docs
-# (2026): File API allows up to 2GB per file; 1M-context models accept ~1h of
-# video at default media resolution (~45min with audio on 2.5 Flash). These
-# values are conservative on purpose — bump them when the docs move.
-DEFAULT_LIMITS = {
-    "max_video_mb": 2048,
-    "max_video_seconds": 3600,
+DEFAULT_MODEL = "gemini-3.5-flash"
+
+# Safety caps checked before deciding single-call vs chunked. The size cap is
+# deliberately below the 2GB free-tier File API hard limit (margin for
+# encoding overhead / estimation error). There is NO meaningful duration cap
+# on the File API, so no duration limit is configured.
+DEFAULT_CAPS = {
+    "chunk_size_cap_bytes": DEFAULT_CHUNK_SIZE_CAP_BYTES,
 }
+
+# Simple exponential backoff for HTTP 429 (rate limit): 2s, 4s, 8s, then fail.
+RATE_LIMIT_BACKOFF_SECONDS = (2, 4, 8)
+
+# Max time to wait for an uploaded file to reach ACTIVE after the upload POST
+# completes. Large chunk files (up to ~1.5GB) are slow to upload and Google
+# takes minutes to finish processing them server-side; 30 minutes is generous
+# for upload + processing on a slow link.
+UPLOAD_ACTIVE_TIMEOUT_SECONDS = 1800
+
+# How many times to retry a single generate_content call on transient
+# HTTP 429/503 errors, with the delay doubling each time (2s, 4s, 8s, ...).
+# 12 retries reaches ~2h of total backoff for short spikes, but more
+# importantly lets a single run ride out a prolonged model-overload 503
+# outage instead of dying after ~14s of transient errors.
+MAX_GENERATE_RETRY_COUNT = 12
+
+# How many attempts to label a chunk (initial full call + gap-fill follow-ups
+# that label only the segments the model truncated/omitted). Follow-ups are
+# tiny and reliable, so a handful always completes even for 500+ segment
+# chunks.
+MAX_VALIDATION_ATTEMPTS = 6
+
+# Per-request HTTP timeout (ms) for the client. The default is unbounded and
+# a slow model response can hang a generate_content call for hours; setting a
+# cap means a hung request raises httpx.TimeoutException, which the SDK
+# retries itself (and then our backoff retries too). 30 minutes is generous
+# for a single 72-minute video chunk.
+GENERATE_HTTP_TIMEOUT_MS = 30 * 60 * 1000
+
+# Cap on the exponential backoff delay between generate_content retries.
+# During a prolonged 503 model-overload outage the backoff doubles 2s->4s->8s
+# indefinitely; capping at a few minutes keeps retrying steadily instead of
+# stretching to absurd gaps, so a single run can wait out an outage that
+# lasts hours rather than exhausting its retries.
+GENERATE_BACKOFF_MAX_DELAY = 120.0
 
 SYSTEM_PROMPT = (
     "You are an expert video editor helping produce a polished YouTube video "
-    "from a raw recording. You will be given the full raw video, its complete "
-    "transcript, and a list of fixed-interval segments. Judge each segment the "
-    "way an experienced human editor would when deciding what to keep in the "
-    "final edit."
+    "from a raw recording. You will be given the raw video, its transcript, "
+    "and a list of fixed-interval segments. Judge each segment the way an "
+    "experienced human editor would when deciding what to keep in the final "
+    "edit."
 )
 
 LABEL_INSTRUCTIONS = (
@@ -66,8 +115,10 @@ LABEL_INSTRUCTIONS = (
     "CUT means a human editor would cut it: dead air, long silences, filler "
     "words, repeated points already made, off-topic tangents, fumbling/setup "
     "noise, low-energy stretches.\n"
-    "Judge every segment in the context of the WHOLE video — a segment is "
-    "interesting or not relative to what surrounds it, not in isolation.\n"
+    "Judge every segment in the context of the video as a whole — a segment is "
+    "interesting or not relative to what surrounds it, not in isolation. For "
+    "long videos judged in chunks, use the earlier-video summary (when "
+    "provided) as context for what came before this chunk.\n"
     "An empty transcript means no speech was detected in that stretch; it is "
     "still a real segment and must be labeled (a meaningful pause before a "
     "punchline can be KEEP; dead air is CUT)."
@@ -76,14 +127,21 @@ LABEL_INSTRUCTIONS = (
 OUTPUT_SCHEMA = (
     'Return ONLY a JSON object, no prose, no markdown fences:\n'
     '{"segments": [{"segment_id": "<id>", "label": "KEEP" or "CUT", '
-    '"confidence": 0.0-1.0, "rationale": "one short sentence"}]}\n'
+    '"confidence": 0.0-1.0, "rationale": "one short sentence"}], '
+    '"chunk_summary": "2-4 sentence running summary of the video content and '
+    'theme so far"}\n'
     "Include EXACTLY one entry per segment_id, using the exact segment_ids "
-    "listed below."
+    "listed below. Even when this is not the first chunk, include the "
+    "chunk_summary so the next portion of the video can use it as context."
 )
 
 
 class WeakLabelError(RuntimeError):
     """Raised when weak-labeling cannot proceed or the response stays invalid."""
+
+    def __init__(self, message: str, attempts: list[dict] | None = None):
+        super().__init__(message)
+        self.attempts = attempts or []
 
 
 def get_api_key() -> str:
@@ -97,29 +155,20 @@ def get_api_key() -> str:
     return key
 
 
-def check_video_within_limits(video_path, duration_seconds, limits=None) -> tuple[bool, str]:
-    """Return (ok, reason). Skips videos that would fail or exceed Gemini limits."""
-    limits = limits or DEFAULT_LIMITS
-    path = Path(video_path)
-    if not path.is_file():
-        return False, f"video file not found: {path}"
-    size_mb = path.stat().st_size / (1024 * 1024)
-    if size_mb > limits["max_video_mb"]:
-        return False, (
-            f"{path.name}: {size_mb:.1f} MB exceeds the {limits['max_video_mb']} MB "
-            "per-file limit — skipping weak-labeling (chunking is out of scope)"
-        )
-    if duration_seconds > limits["max_video_seconds"]:
-        return False, (
-            f"{path.name}: {duration_seconds:.0f}s exceeds the "
-            f"{limits['max_video_seconds']}s video-duration limit — skipping "
-            "weak-labeling (chunking is out of scope)"
-        )
-    return True, ""
+def build_prompt(segments: list[dict], prior_summary: str | None = None) -> str:
+    """The user prompt: segment boundaries + full transcript (+ rolling context).
 
-
-def build_prompt(segments: list[dict]) -> str:
-    """The user prompt: segment boundaries + full transcript, no video (video is separate)."""
+    ``prior_summary`` is the previous chunk's ``chunk_summary`` in a chunked
+    run — brief context approximating earlier-video context. The video itself
+    is passed separately to the API (not embedded in the prompt).
+    """
+    context_block = ""
+    if prior_summary:
+        context_block = (
+            "Context: earlier in this video, ...\n"
+            + prior_summary.strip()
+            + "\n\n"
+        )
     seg_json = [
         {
             "segment_id": s["segment_id"],
@@ -132,6 +181,7 @@ def build_prompt(segments: list[dict]) -> str:
     return "\n\n".join(
         [
             LABEL_INSTRUCTIONS,
+            context_block,
             "Here are the segments to label:",
             json.dumps(seg_json, indent=2),
             OUTPUT_SCHEMA,
@@ -139,32 +189,46 @@ def build_prompt(segments: list[dict]) -> str:
     )
 
 
-def parse_label_response(text: str) -> list[dict]:
-    """Parse the model's text into a list of label entries (normalized).
+def _strip_code_fence(s: str) -> str:
+    s = re.sub(r"^```[a-zA-Z]*\s*", "", s)
+    s = re.sub(r"\s*```$", "", s).strip()
+    return s
 
-    Tolerates markdown code fences and accepts either a bare list or a
-    ``{"segments": [...]}`` object. Raises WeakLabelError on unparseable JSON.
+
+def parse_labeled_response(text: str) -> tuple[list[dict], str]:
+    """Parse model text -> (label entries, chunk_summary).
+
+    Tolerates markdown code fences and accepts either a bare list or a dict
+    with ``segments`` (and optional ``chunk_summary``). Raises WeakLabelError
+    on unparseable JSON.
     """
     if not text or not text.strip():
         raise WeakLabelError("empty response text")
-    s = text.strip()
-    if s.startswith("```"):
-        s = re.sub(r"^```[a-zA-Z]*\s*", "", s)
-        s = re.sub(r"\s*```$", "", s).strip()
+    s = _strip_code_fence(text.strip())
     try:
         data = json.loads(s)
     except json.JSONDecodeError as exc:
         raise WeakLabelError(f"response is not valid JSON: {exc}")
+    summary = ""
     if isinstance(data, dict):
         entries = data.get("segments")
         if entries is None:
             raise WeakLabelError("response JSON object must contain a 'segments' list")
+        chunk_summary = data.get("chunk_summary")
+        if isinstance(chunk_summary, str):
+            summary = chunk_summary
     elif isinstance(data, list):
         entries = data
     else:
         raise WeakLabelError("response JSON must be a list or an object with 'segments'")
     if not isinstance(entries, list):
         raise WeakLabelError("'segments' must be a list")
+    return entries, summary
+
+
+def parse_label_response(text: str) -> list[dict]:
+    """Parse model text into label entries only (backward-compatible)."""
+    entries, _ = parse_labeled_response(text)
     return entries
 
 
@@ -218,11 +282,100 @@ def validate_label_response(expected_ids: list[str], entries: list) -> tuple[boo
     return valid, errors
 
 
-def _upload_video(client, video_path: Path, wait_for_active: bool = True):
-    """Upload via the Files API and wait until the file is ready to use."""
+def _is_transient_error(exc: Exception) -> bool:
+    """True for errors worth a retry-with-backoff.
+
+    - HTTP 429: rate limit (free-tier limits hit easily with several chunked
+      calls in a row).
+    - HTTP 503: model temporarily overloaded — the SDK already retries these
+      itself a few times, but when it finally surfaces one we want one more
+      shot with our own backoff rather than failing the whole labeling run
+      over a transient spike.
+    - Read/connect timeouts: the 30-minute HTTP cap we set means a model that
+      is slow or silently dropped a connection surfaces as a timeout; a retry
+      with a fresh request is the right move instead of crashing the run.
+    """
+    if getattr(exc, "code", None) in (429, 503):
+        return True
+    if isinstance(exc, (httpx.TimeoutException, httpx.ConnectError)):
+        return True
+    return False
+
+
+def _call_with_backoff(fn, label: str, max_retries: int = len(RATE_LIMIT_BACKOFF_SECONDS),
+                       base_delay: float = RATE_LIMIT_BACKOFF_SECONDS[0],
+                       max_delay: float | None = None):
+    """Call ``fn`` retrying on transient HTTP errors with backoff, else fail.
+
+    ``max_retries`` sets how many times to retry; the delay doubles per
+    retry starting at ``base_delay`` (optionally capped at ``max_delay``).
+    Defaults keep the original short schedule (2s, 4s, 8s); the long-video
+    path passes a much bigger count so a single run survives extended 503
+    model-overload outages instead of dying after ~14 seconds of transient
+    errors.
+    """
+    last_exc = None
+    for attempt in range(max_retries):
+        try:
+            return fn()
+        except Exception as exc:  # noqa: BLE001 - surfaced via WeakLabelError
+            if not _is_transient_error(exc):
+                raise
+            last_exc = exc
+            delay = base_delay * (2 ** attempt)
+            if max_delay:
+                delay = min(delay, max_delay)
+            logger.warning("%s got transient HTTP %s; retrying in %ss",
+                           label, getattr(exc, "code", "?"), delay)
+            time.sleep(delay)
+    raise WeakLabelError(
+        f"{label} failed after {max_retries} retries (last: {last_exc})"
+    )
+
+
+def _load_upload_cache(cache_path: Path) -> dict:
+    if cache_path and cache_path.is_file():
+        try:
+            return json.loads(cache_path.read_text())
+        except (OSError, json.JSONDecodeError):
+            return {}
+    return {}
+
+
+def _upload_video(
+    client,
+    video_path: Path,
+    wait_for_active: bool = True,
+    cache_path: Path | None = None,
+):
+    """Upload via the Files API and wait until the file is ready to use.
+
+    Large chunk files (hundreds of MB to ~1.5GB) are slow to upload AND slow
+    for Google to process server-side, so wait up to
+    ``UPLOAD_ACTIVE_TIMEOUT_SECONDS`` (polling every 2s).
+
+    When ``cache_path`` is given, the ``files/<id>`` URI of successfully
+    uploaded+ACTIVE files is persisted there keyed by absolute file path. A
+    later run reuses the uploaded file instead of re-uploading gigabytes (the
+    Files API keeps files for 48h). This is a real cost-saver for the multi-
+    chunk path where a mid-run failure would otherwise re-upload every chunk.
+    """
+    if cache_path is not None:
+        cache = _load_upload_cache(cache_path)
+        uri = cache.get(str(video_path))
+        if uri:
+            try:
+                existing = client.files.get(name=uri)
+                if getattr(existing, "state", None) == "ACTIVE":
+                    logger.info("Reusing already-uploaded file %s for %s",
+                                uri, video_path.name)
+                    return existing
+            except Exception:  # noqa: BLE001 - stale entry, re-upload
+                logger.info("Cached upload %s stale; re-uploading", uri)
+
     video_file = client.files.upload(file=str(video_path))
     if wait_for_active and hasattr(client.files, "get") and getattr(video_file, "name", None):
-        deadline = time.monotonic() + 120
+        deadline = time.monotonic() + UPLOAD_ACTIVE_TIMEOUT_SECONDS
         while time.monotonic() < deadline:
             state = client.files.get(name=video_file.name).state
             if state == "ACTIVE":
@@ -230,15 +383,40 @@ def _upload_video(client, video_path: Path, wait_for_active: bool = True):
             time.sleep(2)
         else:
             raise WeakLabelError(
-                f"uploaded file {video_file.name} never reached ACTIVE state"
+                f"uploaded file {video_file.name} never reached ACTIVE state "
+                f"within {UPLOAD_ACTIVE_TIMEOUT_SECONDS}s"
             )
+
+    if cache_path is not None and getattr(video_file, "name", None):
+        try:
+            cache = _load_upload_cache(cache_path)
+            cache[str(video_path)] = video_file.name
+            cache_path.write_text(json.dumps(cache, indent=2))
+        except OSError as exc:  # noqa: BLE001 - cache is best-effort
+            logger.warning("could not write upload cache %s: %s", cache_path, exc)
     return video_file
 
 
-def _generate(client, model: str, video_file, prompt: str, feedback: str | None = None) -> str:
-    """One generate_content call: video + prompt (+ corrective feedback on retry)."""
+def _generate(client, model: str, video_file, prompt: str,
+              feedback: str | None = None,
+              gap_ids: list[str] | None = None) -> str:
+    """One generate_content call: video + prompt (+ corrective feedback on retry).
+
+    When ``gap_ids`` is given (a follow-up call), the model is asked to label
+    ONLY those segment ids — a small, reliable request — instead of re-labeling
+    the whole chunk. Retries with exponential backoff on HTTP 429/503.
+    """
     contents = [video_file, prompt]
-    if feedback:
+    if gap_ids:
+        contents.append(
+            "CORRECTIVE GAP-FILL REQUEST — your previous response omitted these "
+            "segment ids (your output was truncated):\n"
+            + "\n".join(f"- {sid}" for sid in gap_ids)
+            + "\nReturn a JSON list of ONLY these segments, each as "
+              '{"segment_id": ..., "label": "KEEP" or "CUT"}. Do not include '
+              "any other segments."
+        )
+    elif feedback:
         contents.append(
             "CORRECTIVE FEEDBACK — your previous response failed validation:\n"
             + feedback
@@ -247,98 +425,131 @@ def _generate(client, model: str, video_file, prompt: str, feedback: str | None 
         )
     if types is None:  # pragma: no cover
         raise WeakLabelError("google-genai SDK not installed (pip install google-genai)")
-    response = client.models.generate_content(
-        model=model,
-        contents=contents,
-        config=types.GenerateContentConfig(
-            system_instruction=SYSTEM_PROMPT,
-            response_mime_type="application/json",
-        ),
-    )
-    return response.text or ""
+
+    def _do_generate():
+        response = client.models.generate_content(
+            model=model,
+            contents=contents,
+            config=types.GenerateContentConfig(
+                system_instruction=SYSTEM_PROMPT,
+                response_mime_type="application/json",
+            ),
+        )
+        return response.text or ""
+
+    return _call_with_backoff(_do_generate, label=f"generate_content ({model})",
+                              max_retries=MAX_GENERATE_RETRY_COUNT,
+                              max_delay=GENERATE_BACKOFF_MAX_DELAY)
 
 
-def weak_label_video(
-    video_id: str,
-    video_path: str | Path,
-    segments: list[dict],
-    output_dir: str | Path,
-    api_key: str | None = None,
-    model: str = DEFAULT_MODEL,
-    limits: dict | None = None,
-    force: bool = False,
-    client=None,
-) -> Path | None:
-    """Weak-label every segment of a video with one Gemini call.
+def _one_call_with_validation(
+    client,
+    model: str,
+    video_file,
+    prompt: str,
+    expected_ids: list[str],
+    label: str,
+) -> tuple[list[dict], str, list[dict]]:
+    """Label all expected segments, gap-filling any the model truncates.
 
-    Returns the path to the validated ``{video_id}_weak.json``, or None if the
-    video was skipped (over Gemini's limits). Cached: re-running without
-    ``force`` returns the existing output without calling the API again.
+    The model routinely truncates JSON output for large chunks (500+ segments
+    hit its output-token ceiling), so a single response rarely covers the whole
+    chunk. Strategy: do the full call, then send small follow-up calls asking
+    only for the *missing* segment ids, merging each result. The follow-ups are
+    tiny, so they reliably complete.
+
+    Returns (validated_entries, chunk_summary, attempt_records). Raises
+    WeakLabelError if a gap-fill fails.
     """
-    if genai is None:  # pragma: no cover
-        raise WeakLabelError("google-genai SDK not installed (pip install google-genai)")
-
-    out_dir = Path(output_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
-    raw_path = out_dir / f"{video_id}_raw_response.json"
-    out_path = out_dir / f"{video_id}_weak.json"
-
-    if out_path.is_file() and not force:
-        logger.info("Weak labels already exist, skipping API call: %s", out_path)
-        return out_path
-
-    video_path = Path(video_path)
-    duration = max(s["end"] for s in segments) if segments else 0.0
-    ok, reason = check_video_within_limits(video_path, duration, limits)
-    if not ok:
-        logger.warning("%s", reason)
-        return None
-
-    if client is None:
-        client = genai.Client(api_key=api_key or get_api_key())
-
-    video_file = _upload_video(client, video_path)
-    prompt = build_prompt(segments)
-    expected_ids = [s["segment_id"] for s in segments]
-
-    attempts = []
+    merged: dict[str, dict] = {}
+    attempts: list[dict] = []
+    summary = ""
     errors: list[str] = []
-    entries: list[dict] = []
-    for attempt in range(2):  # initial call + one corrective retry
-        feedback = "\n".join(f"- {e}" for e in errors) if errors else None
-        resp_text = _generate(client, model, video_file, prompt, feedback=feedback)
-        record = {"attempt": attempt + 1, "response_text": resp_text, "errors": None}
+    gap_ids: list[str] | None = None
+    feedback: str | None = None
+
+    for attempt in range(1, MAX_VALIDATION_ATTEMPTS + 1):
+        resp_text = _generate(client, model, video_file, prompt,
+                              feedback=feedback, gap_ids=gap_ids)
+        record = {"attempt": attempt, "response_text": resp_text, "errors": None,
+                  "gap_ids": gap_ids}
+        entries: list[dict] = []
+        call_summary = ""
         try:
-            parsed = parse_label_response(resp_text)
-            ok_response, errs = validate_label_response(expected_ids, parsed)
+            entries, call_summary = parse_labeled_response(resp_text)
+            entries = [e for e in entries if e.get("segment_id") in expected_ids]
+            for e in entries:
+                merged[e["segment_id"]] = e
+            if call_summary:
+                summary = call_summary
+            ok_response, errs = validate_label_response(
+                expected_ids, [merged.get(s) for s in expected_ids]
+            )
         except WeakLabelError as exc:
             errs = [str(exc)]
             ok_response = False
         record["errors"] = errs if not ok_response else None
         attempts.append(record)
         if ok_response:
-            entries = parsed
-            break
-        errors = errs
-        logger.warning("Weak-label response invalid (attempt %d): %s",
-                       attempt + 1, "; ".join(errors))
+            return [merged[sid] for sid in expected_ids], summary, attempts
 
-    if not entries:
+        missing = [sid for sid in expected_ids if sid not in merged]
+        gap_ids = missing or None
+        if gap_ids:
+            feedback = None
+            logger.warning(
+                "%s still missing %d segment(s) after attempt %d: %s...",
+                label, len(missing), attempt, ", ".join(missing[:5]),
+            )
+        else:
+            feedback = "\n".join(f"- {e}" for e in errs)
+            gap_ids = None
+            logger.warning(
+                "%s still invalid after attempt %d: %s",
+                label, attempt, "; ".join(errs[:5]),
+            )
+
+    raise WeakLabelError(
+        f"{label} failed after {MAX_VALIDATION_ATTEMPTS} attempts — still missing "
+        f"{len(gap_ids or [])} segment(s): " + ", ".join((gap_ids or [])[:10])
+        + " (raw responses were cached; rerun with --force to retry)",
+        attempts=attempts,
+    )
+
+
+def _weak_label_single(
+    video_id: str,
+    video_path: Path,
+    segments: list[dict],
+    out_dir: Path,
+    client,
+    model: str,
+    out_path: Path,
+    raw_path: Path,
+) -> tuple[Path, bool]:
+    """Unchunked path: exactly one Gemini call for the whole video."""
+    video_file = _upload_video(
+        client, video_path, cache_path=out_dir / f"{video_id}_uploads.json"
+    )
+    prompt = build_prompt(segments)
+    expected_ids = [s["segment_id"] for s in segments]
+
+    try:
+        entries, _, attempts = _one_call_with_validation(
+            client, model, video_file, prompt, expected_ids,
+            label=f"weak-labeling {video_id}",
+        )
+    except WeakLabelError as exc:
         with open(raw_path, "w") as f:
             json.dump(
-                {"video_id": video_id, "model": model, "attempts": attempts},
+                {"video_id": video_id, "model": model,
+                 "prompt": prompt, "attempts": exc.attempts},
                 f, indent=2,
             )
-        raise WeakLabelError(
-            f"Weak labeling failed for {video_id} after retry — "
-            + "; ".join(errors)
-            + f" (raw responses saved to {raw_path})"
-        )
+        raise
 
-    # Emit one entry per segment, in canonical order.
     by_id = {e["segment_id"]: e for e in entries}
     validated = [by_id[sid] for sid in expected_ids]
-
     with open(raw_path, "w") as f:
         json.dump(
             {"video_id": video_id, "model": model, "prompt": prompt,
@@ -349,22 +560,178 @@ def weak_label_video(
     with open(out_path, "w") as f:
         json.dump(validated, f, indent=2)
     n_keep = sum(1 for e in validated if e["label"] == "KEEP")
-    logger.info(
-        "Weak-labeled %s: %d segments (%d KEEP, %d CUT) -> %s",
-        video_id, len(validated), n_keep, len(validated) - n_keep, out_path,
+    logger.info("Weak-labeled %s: %d segments (%d KEEP, %d CUT) -> %s",
+                video_id, len(validated), n_keep, len(validated) - n_keep, out_path)
+    return out_path, True
+
+
+def _weak_label_chunked(
+    video_id: str,
+    video_path: Path,
+    segments: list[dict],
+    out_dir: Path,
+    client,
+    model: str,
+    out_path: Path,
+    size_cap_bytes: int,
+    chunk_dir: Path,
+) -> tuple[Path, bool]:
+    """Chunked path: one Gemini call per chunk with rolling-summary context."""
+    plans = chunk_video.run_chunking(
+        video_path,
+        segments,
+        chunk_dir,
+        size_cap_bytes=size_cap_bytes,
     )
-    return out_path
+    if plans is None:
+        # Race: file no longer over the cap; fall back to the single-call path.
+        return _weak_label_single(
+            video_id, video_path, segments, out_dir, client, model,
+            out_path, out_dir / f"{video_id}_raw_response.json",
+        )
+
+    full_ids = [s["segment_id"] for s in segments]
+    by_id = {s["segment_id"]: s for s in segments}
+    merged: dict[str, dict] = {}
+    rolling_summary = ""
+
+    for plan in plans:
+        chunk_segments = [by_id[sid] for sid in plan.segment_ids]
+        expected_ids = [s["segment_id"] for s in chunk_segments]
+        chunk_raw = out_dir / f"{video_id}_raw_response_chunk{plan.index}.json"
+
+        prompt = build_prompt(chunk_segments, prior_summary=rolling_summary or None)
+        video_file = _upload_video(
+            client, Path(plan.file),
+            cache_path=out_dir / f"{video_id}_uploads.json",
+        )
+
+        try:
+            entries, chunk_summary, attempts = _one_call_with_validation(
+                client, model, video_file, prompt, expected_ids,
+                label=f"weak-labeling {video_id} chunk {plan.index}",
+            )
+        except WeakLabelError as exc:
+            with open(chunk_raw, "w") as f:
+                json.dump(
+                    {"video_id": video_id, "model": model,
+                     "chunk_index": plan.index, "prompt": prompt,
+                     "attempts": exc.attempts},
+                    f, indent=2,
+                )
+            raise
+
+        for e in entries:
+            merged[e["segment_id"]] = e
+        if chunk_summary:
+            rolling_summary = chunk_summary
+
+        with open(chunk_raw, "w") as f:
+            json.dump(
+                {"video_id": video_id, "model": model, "chunk_index": plan.index,
+                 "prompt": prompt,
+                 "chunk_summary": chunk_summary,
+                 "uploaded_file_uri": getattr(video_file, "uri", None),
+                 "attempts": attempts},
+                f, indent=2,
+            )
+        logger.info("Chunk %d/%d labeled: %d segments, summary=%s",
+                    plan.index + 1, len(plans), len(entries),
+                    f"{chunk_summary[:60]}..." if chunk_summary else "(none)")
+
+    # Merge across chunks: canonical order + full coverage re-validation.
+    validated = [merged.get(sid) for sid in full_ids]
+    if any(v is None for v in validated):
+        missing = [sid for sid, v in zip(full_ids, validated) if v is None]
+        raise WeakLabelError(
+            f"Merged weak labels for {video_id} are missing "
+            f"{len(missing)} segment(s) at chunk edges: "
+            + ", ".join(missing)
+        )
+    ok, errs = validate_label_response(full_ids, validated)
+    if not ok:
+        raise WeakLabelError(
+            f"Merged weak labels for {video_id} failed full validation — "
+            "chunk-boundary artifacts present: " + "; ".join(errs)
+        )
+    with open(out_path, "w") as f:
+        json.dump(validated, f, indent=2)
+    n_keep = sum(1 for e in validated if e["label"] == "KEEP")
+    logger.info("Weak-labeled %s (chunked): %d segments (%d KEEP, %d CUT) -> %s",
+                video_id, len(validated), n_keep, len(validated) - n_keep, out_path)
+    return out_path, True
+
+
+def weak_label_video(
+    video_id: str,
+    video_path: str | Path,
+    segments: list[dict],
+    output_dir: str | Path,
+    api_key: str | None = None,
+    model: str = DEFAULT_MODEL,
+    caps: dict | None = None,
+    force: bool = False,
+    client=None,
+    chunk_dir: str | Path | None = None,
+) -> Path | None:
+    """Weak-label every segment of a video (single call or chunked).
+
+    Returns the path to the validated ``{video_id}_weak.json``. Cached:
+    re-running without ``force`` returns the existing output without calling
+    the API again. ``chunk_dir`` defaults to ``<output_dir>/../chunks`` when
+    None (chunking only happens for videos over the size cap).
+    """
+    if genai is None:  # pragma: no cover
+        raise WeakLabelError("google-genai SDK not installed (pip install google-genai)")
+
+    out_dir = Path(output_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_path = out_dir / f"{video_id}_weak.json"
+
+    if out_path.is_file() and not force:
+        logger.info("Weak labels already exist, skipping API call: %s", out_path)
+        return out_path
+
+    video_path = Path(video_path)
+    if not video_path.is_file():
+        logger.warning("video file not found: %s", video_path)
+        return None
+
+    caps = caps or dict(DEFAULT_CAPS)
+    size_cap = int(caps.get("chunk_size_cap_bytes", DEFAULT_CHUNK_SIZE_CAP_BYTES))
+
+    if client is None:
+        client = genai.Client(
+            api_key=api_key or get_api_key(),
+            http_options=types.HttpOptions(timeout=GENERATE_HTTP_TIMEOUT_MS),
+        )
+
+    needs_chunking = video_path.stat().st_size > size_cap
+    if needs_chunking:
+        chunk_dir = Path(chunk_dir) if chunk_dir else (
+            out_dir.parent / "chunks"
+        )
+        return _weak_label_chunked(
+            video_id, video_path, segments, out_dir, client, model, out_path,
+            size_cap, chunk_dir,
+        )[0]
+
+    return _weak_label_single(
+        video_id, video_path, segments, out_dir, client, model,
+        out_path, out_dir / f"{video_id}_raw_response.json",
+    )[0]
 
 
 def main(argv: list[str] | None = None) -> None:
     import argparse
     import logging
 
-    from .align import load_segments
+    from .segment import load_segments as load_segments_objs
     from .utils import load_config, resolve_from_project_root, setup_logging
 
     parser = argparse.ArgumentParser(
-        description="Weak-label every segment of a video with Gemini (one API call)"
+        description="Weak-label every segment of a video with Gemini "
+                    "(one call, or chunked for videos over the size cap)"
     )
     parser.add_argument("video", help="Path to the raw video file (video_id = filename stem)")
     parser.add_argument(
@@ -379,22 +746,24 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("-v", "--verbose", action="store_true", help="Debug logging")
     args = parser.parse_args(argv)
 
-    from .align import load_segments
-
     setup_logging(logging.INFO if not args.verbose else logging.DEBUG)
     config = load_config(args.config)
-    segments = load_segments(resolve_from_project_root(config["paths"]["segments_dir"])
+    segment_objs = load_segments_objs(resolve_from_project_root(config["paths"]["segments_dir"])
                              / f"{Path(args.video).stem}.json")
+    segments = [s.to_dict() for s in segment_objs]
     out_dir = resolve_from_project_root(config["labels"]["output_dir"])
+    chunk_dir = resolve_from_project_root(config["paths"]["chunks_dir"])
     gemini = config["gemini"]
+    caps = {"chunk_size_cap_bytes": gemini.get("chunk_size_cap_bytes")}
     out = weak_label_video(
         Path(args.video).stem, args.video, segments, out_dir,
         model=args.model or gemini["model"],
-        limits=gemini,
+        caps=caps,
         force=args.force,
+        chunk_dir=chunk_dir,
     )
     if out is None:
-        print("Skipped (video exceeds Gemini limits).")
+        print("Skipped (no output produced).")
     else:
         print(f"Weak labels: {out}")
 

@@ -1,0 +1,878 @@
+[
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0000",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Shows the initial game screen and sets up the visual environment."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0001",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Introductory greeting and introducing the game's name, Archvale."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0002",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "A brief pause with no commentary."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0003",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Mentions that there is significant new progress since the last update."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0004",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains how the developer intends to showcase the game features through a simulated starting playthrough."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0005",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during gameplay."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0006",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Confirms the current state of showcase as the demo form."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0007",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Dead air during a gameplay sequence."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0008",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains that there are loose objectives for players to aim for to progress in the game."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0009",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Introduces the forest area as the starting spawning location."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0010",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains collecting shells as the first priority crafting resource to make armor."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0011",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "States that the second priority is finding the town."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0012",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Elaborates on towns being a recurring theme and their role in the story."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0013",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "A brief pause with no commentary as the character moves."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0014",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "States that the developer will now attempt to locate the town."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0015",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Introduces chests as a feature in the game."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0016",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains chests can drop equipment and weapons."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0017",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains that enemies can also drop weapons, setting the third priority of finding gear."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0018",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Draws a line to how these priorities lead to obtaining stronger resources."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0019",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Detailed explanation of early-game progression: reaching the underground, breaking into caves, and traveling to the desert for iron."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0020",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains the necessity of buying a pickaxe from the town shop by grinding money."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0021",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Points out that this structure acts as a pacing mechanic to help players learn the game."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0022",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Continues explanation on preventing players from venturing too far too quickly."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0023",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Concludes that the forest biome offers plenty of introductory tasks."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0024",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during exploration."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0025",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Highlights the new music added to the background, credited to composer Goji."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0026",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Praising the composer's work."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0027",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Expresses hope that Goji will compile the entire soundtrack."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0028",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during gameplay."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0029",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Introduces healing potions and health drops from enemies to aid survivability."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0030",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "A silent stretch of combat gameplay."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0031",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Announces that the player has found the town."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0032",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during a brief visual showcase of the town."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0033",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains town NPCs can be interacted with."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0034",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silent pause showing text dialogue on screen."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0035",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Laughs about dialogue placeholder text."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0036",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Introduces the inn building."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0037",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Admits the inn is currently barren and lacks functionality."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0038",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Introduces the town shop."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0039",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Initiates interaction with the shopkeeper."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0040",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Reviews the dialogue system for shopping."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0041",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Discusses wanting to buy the stone pickaxe and notes a color text bug."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0042",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Suggests the text color should be red when players cannot afford items."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0043",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Introduces the crafting area and demonstrates crafting armor and shields from shells."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0044",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Differentiates main armor which affects visuals, from sub armor."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0045",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Discusses sub armor details such as quivers for ranged stats and shields for melee tanking."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0046",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Notices a current lack of funds."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0047",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Plans to locate the desert biome to harvest iron."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0048",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during combat."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0049",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Acknowledges some item drops like honey currently lack a purpose but will have uses later."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0050",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Vows that item uses won't merely be for selling to NPCs."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0051",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Expresses a desire for creative mechanics."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0052",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Continues explaining non-monetary functions of items."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0053",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Suggests fetch quests or character-specific items."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0054",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Finishes his thought on item uses."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0055",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Addresses a frequently asked question regarding the story, while obtaining an amethyst staff."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0056",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Discusses the narrative plans."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0057",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Confirms there will be a story to follow."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0058",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during a brief pause in speech."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0059",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Confirms a main questline alongside exploration."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0060",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Highlights the freedom of an open-world design."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0061",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during movement."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0062",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Mentions that a quest system is implemented but currently broken."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0063",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Describes how randomly generated NPC quests will help earn money."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0064",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence as combat gameplay proceeds."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0065",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Points out several visual bugs with the new mini-map."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0066",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Identifies the mini-map feature as a newly added element."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0067",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains how the mini-map draws icons to signal points of interest."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0068",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence as he plays."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0069",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Notes a bug where objects (like chests) render on the map even when offscreen."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0070",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during nighttime walking."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0071",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Reiterates that offscreen rendering is unintended."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0072",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Draws attention to a bug where the shop is pitch black at night but still open."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0073",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Confirms the purchase of the stone pickaxe."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0074",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Observes that the stone pickaxe's icon lacks a stone texture and needs correction."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0075",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Prepares to leave the biome in search of desert iron."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0076",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Short silent segment of gameplay."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0077",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Mentions that iron will be universally useful for weapons and armor."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0078",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains pickaxes unlock underground areas (not yet implemented) and notes manually placed adjacent biomes."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0079",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Anticipates entering the desert biome directly below."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0080",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence transitioning biomes."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0081",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Announces arrival in the desert biome."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0082",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Details balancing changes made to make the desert easier to navigate."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0083",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during exploration of the desert."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0084",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Reveals future plans to make the desert biome more active and engaging."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0085",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Quiet segment showing character exploration."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0086",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Observes a current lack of active desert enemies."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0087",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Extended stretch of silent mining."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0088",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Showcases harvesting iron in the desert."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0089",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Critiques the desert gameplay as currently single-note, calling it lame."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0090",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "A brief pause with no commentary."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0091",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Reveals plans to release a free public demo."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0092",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Aims to keep the demo updated with recurring content additions."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0093",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "States that this ensures continuous playability."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0094",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Advocates for a constant developer-player feedback loop."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0095",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Illustrates feedback concepts like weapon balancing and area difficulty."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0096",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Confirms this feedback loop is the official plan."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0097",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Gameplay with no speech."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0098",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Mentions that the desert biome will feature unique music eventually."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0099",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains that it currently copies the forest theme."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0100",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "No speech during gameplay."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0101",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Notes desert chests contain distinct loot compared to forest chests."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0102",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence as mining continues."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0103",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Decides to execute more mining."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0104",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Proposes looping back to the starting biome via an alternative path."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0105",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during travel."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0106",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains biome layout connectivity principles."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0107",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Details plans for a map system to showcase discovered biomes."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0108",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence while looking around."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0109",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains how the mapping system will help players plot and locate themselves."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0110",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Emphasizes that exploration is a cornerstone design element."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0111",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains that the title of the game represents the 'Arches' mechanic."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0112",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Transitioning thoughts while obtaining items."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0113",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Gets excited about finding two rare amethyst staffs (1 in 100 chance)."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0114",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Laughs about the lucky RNG."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0115",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence after combat."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0116",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains that Arches are an integral story mechanic."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0117",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains Arches act as fast-travel teleportation hubs across the world map."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0118",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during gameplay traversal."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0119",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Realizes the path is a dead end and heads back through the desert."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0120",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence as he backtracks."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0121",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Highlights updates made to the character's dodge roll mechanic."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0122",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Compares the roll's behavior to the system in Enter the Gungeon."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0123",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Breaks down invincibility frames during the air phase of the roll."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0124",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Breaks down vulnerability frames during the ground recovery phase."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0125",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains that there are clear tactical downsides to blindly spamming dodge rolls."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0126",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Concludes that overusing rolls can result in taking unwanted damage."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0127",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence while traversing."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0128",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Jokes about a weather anomaly where it rains in the desert."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0129",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Mentions rain also currently clips indoors, making desert rain acceptable for now."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0130",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence as he travels back."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0131",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Plans to return to town and highlights the need for a larger map UI."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0132",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "A silent sequence of character movement."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0133",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Explains the larger map would display explored areas in a single view."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0134",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence during town traversal."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0135",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Enters a building and is pleased to discover he successfully fixed the indoor rain bug."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0136",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Begins crafting iron bars using the collected iron ore."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0137",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence as item crafting menu is navigated."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0138",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Discovers that he only gathered a small amount of iron."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0139",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Decides to craft the iron armor for a visual upgrade, noting the cool cosmetic change."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0140",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Summarizes the game's core progression loop based on resource gathering."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0141",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Details how difficulty will scale across zones."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0142",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Notes the structure will open up into multiple simultaneously accessible biomes."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0143",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Highlights that this structure prevents a strictly linear progression system."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0144",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Hopes viewers find the update interesting and reiterates plans for a demo."
+  },
+  {
+    "segment_id": "Archvale Devlog #3 [oP2aj995Go4]_0145",
+    "label": "KEEP",
+    "confidence": 1.0,
+    "rationale": "Signs off, thanking viewers and promising another devlog soon."
+  }
+]

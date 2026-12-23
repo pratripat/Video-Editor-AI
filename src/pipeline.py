@@ -1,11 +1,8 @@
-"""End-to-end pipeline: ingest -> audio extraction -> segmentation -> (optional) transcription + alignment.
+"""End-to-end pipeline: ingest -> audio extraction -> transcription -> segmentation.
 
-Stage 1 steps (ingest/audio/segments) run by default with no GPU needed.
-Pass ``transcribe=True`` (or the ``--transcribe`` flag) to additionally run
-Whisper transcription and align it onto the fixed-interval segments (Stage 2).
+Stage 1: ingest -> audio -> transcribe (Whisper with word timestamps) -> segment (pause-based).
 
-Runnable as a plain script (``python -m src.pipeline <video>``) and
-importable so the same call works inside a Colab cell:
+Runnable as a plain script (``python -m src.pipeline <video>``) and importable:
 
     from src.pipeline import run_pipeline
     summary = run_pipeline("path/to/video.mp4", transcribe=True)
@@ -17,8 +14,8 @@ import json
 import logging
 from pathlib import Path
 
-from . import align, audio_extract, ingest, segment
-from .transcribe import TranscriptionError, transcribe as run_transcription
+from . import audio_extract, ingest, segment, transcribe as transcribe_module
+from .transcribe import TranscriptionError
 from .utils import (
     DEFAULT_CONFIG_PATH,
     PROJECT_ROOT,
@@ -35,10 +32,10 @@ logger = get_logger(__name__)
 def run_pipeline(
     video_path: str | Path,
     config: dict | None = None,
-    transcribe: bool = False,
+    do_transcribe: bool = True,
     force_transcribe: bool = False,
 ) -> dict:
-    """Run Stage 1 (ingest -> audio -> segments) and optionally Stage 2.
+    """Run Stage 1 (ingest -> audio -> transcribe -> segment).
 
     Returns a JSON-serializable summary dict with metadata, output paths,
     and segment count. Raises the module-specific errors on failure.
@@ -47,7 +44,6 @@ def run_pipeline(
 
     metadata = ingest.ingest(video_path)
 
-    segment_length = float(config["segment_length_seconds"])
     audio_cfg = config.get("audio", {})
     sample_rate = int(audio_cfg.get("sample_rate", 16000))
     channels = int(audio_cfg.get("channels", 1))
@@ -62,8 +58,21 @@ def run_pipeline(
         channels=channels,
     )
 
-    segments = segment.build_segments(metadata.video_id, metadata.duration, segment_length)
-    segment.validate_segments(segments, metadata.duration)
+    # Stage 2: Transcription (with word-level timestamps)
+    transcript_dir = ensure_dir(
+        resolve_from_project_root(config["paths"]["transcript_output_dir"])
+    )
+    transcript_path = transcribe_module.transcribe(
+        audio_path,
+        model_size=config.get("whisper_model_size", "small"),
+        language=config.get("whisper_language"),
+        output_dir=transcript_dir,
+        force=False,
+    )
+
+    # Stage 3: Transcript-aware segmentation
+    segments = segment.create_segments_from_transcript(metadata.video_id, transcript_path)
+    segment.validate_segments([s.to_dict() for s in segments], metadata.duration)
     segments_path = segment.write_segments(
         segments, segments_dir / f"{metadata.video_id}.json"
     )
@@ -78,37 +87,23 @@ def run_pipeline(
             "codec": metadata.codec,
             "file_size_bytes": metadata.file_size,
         },
-        "segment_length_seconds": segment_length,
         "num_segments": len(segments),
         "audio_path": str(audio_path),
         "segments_path": str(segments_path),
+        "transcript_path": str(transcript_path),
+        "transcribed": True,
     }
 
-    if transcribe:
-        transcript_dir = ensure_dir(
-            resolve_from_project_root(config["paths"]["transcript_output_dir"])
-        )
-        transcript_path = run_transcription(
-            audio_path,
-            model_size=config.get("whisper_model_size", "small"),
-            language=config.get("whisper_language"),
-            output_dir=transcript_dir,
-            force=force_transcribe,
-        )
-        align.enrich_video(metadata.video_id, segments_path, transcript_path)
-        summary["transcript_path"] = str(transcript_path)
-        summary["transcribed"] = True
-
     logger.info(
-        "Pipeline complete: %s -> %d segments @ %.1fs each",
-        metadata.video_id, len(segments), segment_length,
+        "Pipeline complete: %s -> %d variable-length segments",
+        metadata.video_id, len(segments),
     )
     return summary
 
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
-        description="video -> metadata + audio + segments (+ optional transcription)"
+        description="video -> metadata + audio + transcription + segments"
     )
     parser.add_argument("video", help="Path to the raw video file")
     parser.add_argument(
@@ -117,9 +112,9 @@ def main(argv: list[str] | None = None) -> None:
         help="Path to config.yaml (default: configs/config.yaml)",
     )
     parser.add_argument(
-        "--transcribe",
+        "--no-transcribe",
         action="store_true",
-        help="Also run Whisper transcription + align onto segments (Stage 2)",
+        help="Skip transcription (produces fixed-segment fallback only for testing)",
     )
     parser.add_argument(
         "--force-transcribe",
@@ -136,7 +131,7 @@ def main(argv: list[str] | None = None) -> None:
         summary = run_pipeline(
             args.video,
             load_config(args.config),
-            transcribe=args.transcribe,
+            do_transcribe=not args.no_transcribe,
             force_transcribe=args.force_transcribe,
         )
     except (ingest.VideoError, audio_extract.AudioExtractionError,
@@ -148,4 +143,3 @@ def main(argv: list[str] | None = None) -> None:
 
 if __name__ == "__main__":
     main()
-

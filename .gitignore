@@ -28,3 +28,12 @@ data/raw/*
 data/audio/*
 !data/raw/.gitkeep
 !data/audio/.gitkeep
+
+# Chunked video pieces generated for weak-labeling (regenerable from data/raw)
+data/chunks/*
+
+# Stage 4 model artifacts + cached features (regenerable from labels/audio)
+data/models/*
+!data/models/.gitkeep
+data/features/*
+!data/features/.gitkeep

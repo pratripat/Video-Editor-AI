@@ -162,7 +162,7 @@ def run_session(
 def main(argv: list[str] | None = None) -> None:
     import argparse
 
-    from .align import load_segments
+    from .segment import load_segments
     from .utils import load_config, resolve_from_project_root
 
     parser = argparse.ArgumentParser(

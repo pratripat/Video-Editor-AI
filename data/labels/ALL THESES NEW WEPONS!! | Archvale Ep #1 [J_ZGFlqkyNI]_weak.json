@@ -1,0 +1,3050 @@
+[
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0000",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "An engaging intro where the player introduces the game and the premise of the video."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0001",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Choosing Hardcore mode sets up high stakes and establishes the tone of the playthrough."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0002",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The player shows the lore intro of the game, setting the stage for the story."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0003",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Continuation of the game's intro story, which provides necessary context."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0004",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "A critical piece of lore introducing the seven stones, which represents the overall goal of the game."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0005",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Important lore detail about restoring the bridge between worlds."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0006",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The final part of the lore intro that transition directly into active gameplay."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0007",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The player transitions to active gameplay with first-person commentary on starting out."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0008",
+    "label": "CUT",
+    "confidence": 0.7,
+    "rationale": "Just a filler reaction word with no value."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0009",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains the controls and user interface, which is useful for viewers following along."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0010",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Off-topic experimentation with keys, slowing down the pace."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0011",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence as the player moves."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0012",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Low-energy filler statement as the player navigates basic rooms."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0013",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "First weapon chest found; obtaining the Wooden Blade is a key gameplay milestone."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0014",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "A funny reaction to an NPC ghost encounter."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0015",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet exploration and walking."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0016",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Speculating on story lore without any action on screen."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0017",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Introduction of basic combat tutorial instructions."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0018",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Clear and upbeat reactions during the initial combat tutorial."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0019",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet interval with walking."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0020",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the dodge mechanics in response to projectile attacks."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0021",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Active dodging commentary which shows mechanics under pressure."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0022",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Player's evaluation of the difficulty so far keeps the narrative flowing."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0023",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "An explanation of the combat pacing and getting the tutorial buttons."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0024",
+    "label": "CUT",
+    "confidence": 0.75,
+    "rationale": "Fumbling briefly with simple tutorial progression."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0025",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence and walking to the next area."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0026",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Learning the timing for dodging through hazards to avoid damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0027",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The player demonstrates successfully dodging under pressure."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0028",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Brief silence between rooms."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0029",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Expresses positive feedback on the tutorial layout."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0030",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A highly energetic, hyped reaction to a successful combo of dodges."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0031",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "First intense mob encounter with multiple slimes."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0032",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Managing mob aggro on-screen with commentary."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0033",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Assessing the challenge level at this point in the tutorial."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0034",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A funny commentary realizing he is still only on the beginner level."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0035",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The player takes damage for the first time and reacts humorously."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0036",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quiet moment during combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0037",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the strategy of moving in circles during mob fights."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0038",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Clearing the area and obtaining a new piece of equipment (ring)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0039",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the inventory UI, stat boosts, and camera adjustments."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0040",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Technical talk about repositioning the webcam, which isn't game-related."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0041",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains coin collections and destruction mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0042",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Slight pause with no spoken dialogue."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0043",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Good explanation of using healing flasks."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0044",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent traversal and pathing."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0045",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Introduction to the Cradlewood zone."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0046",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Traversal with no meaningful commentary."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0047",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains map elements and fountain restoration mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0048",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "First engagement with a large slime enemy."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0049",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Strategic commentary during battle."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0050",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Clear assessment of current enemy mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0051",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Dead air during navigation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0052",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Introduces iron ore collection mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0053",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Points out key loot proximity pickup mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0054",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Filler utterance."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0055",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the item pickup mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0056",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Navigates pathing options."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0057",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent screen exploration."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0058",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Speculates about RPG build variety in the game."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0059",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent combat with standard slimes."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0060",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Commentary on tactical movements to prevent cornering."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0061",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Clean battle resolution and resource pickup."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0062",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent walking through cleared area."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0063",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovers throwing mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0064",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Positive reaction to interactive game design."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0065",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silence before engaging."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0066",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Deep discussion about healing strategies and custom builds."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0067",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Expands on combining elements for synergies."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0068",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Surprised reaction to a sudden enemy kill."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0069",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Speculates about enemy water mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0070",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Introduces newly discovered bat enemies."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0071",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent fight sequence with bats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0072",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discusses bat enemy speeds and behaviors."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0073",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Affirms bats are fast and tough to hit."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0074",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Dead air during zone transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0075",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Enters Timberwell and speaks with the blacksmith NPC."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0076",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Approaches the crafting anvil."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0077",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Identifies the crafting UI."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0078",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains materials and crafting loops in the town."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0079",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Menu navigation statement."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0080",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Checks for necessary crafting requirements."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0081",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent recipe checking."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0082",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Figuring out item click details."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0083",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reviews ingredients like iron ore."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0084",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Reading menu labels out loud."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0085",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovers Slime Bubbler weapon recipe."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0086",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Realizes the lack of a Bubble Scepter."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0087",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Reading item name."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0088",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reads recipe for Slimy Flail."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0089",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Mentions Moon Jelly Cap recipe."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0090",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Brief observation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0091",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Decides to hold off on crafting early on."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0092",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Decides to save shell resources."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0093",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Converses with town kid NPC."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0094",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Determines early-game items aren't immediately necessary."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0095",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Saves resources for later use."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0096",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains fast travel map system and town chest storage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0097",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Short reaction to chest storage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0098",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reads fountain lore from elder NPC."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0099",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finishes reading dialogue lore."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0100",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Unnecessary pause."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0101",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explores the rest of the village area."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0102",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Tours the village paths."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0103",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovers edge boundaries of the map."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0104",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finds a chest in the wilderness."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0105",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Looting weapon drop from the chest."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0106",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Acquires Wooden Boomerang."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0107",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Enthusiastic reaction to boomerang weapon mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0108",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent screen traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0109",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Prepares for next screen interaction."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0110",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "No dialogue or action."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0111",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Checks boomerang combat viability."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0112",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Repetitive combat with no speaking."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0113",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Asks about ranged vs melee gameplay options."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0114",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Examines character inventory and tooltips."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0115",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains swipe mechanics for melee weapons."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0116",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovers map tracking and navigation path splits."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0117",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Analyzes branching map paths."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0118",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Outlines a route exploration strategy."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0119",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent walk sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0120",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Details route plan step-by-step."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0121",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Formulates strategy to farm resource materials efficiently."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0122",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Escaping a dangerous corner trap during combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0123",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tense combat maneuver explanation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0124",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Warns about dangers of getting cornered in Archvale."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0125",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Elaborates on why being trapped is deadly."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0126",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent navigation sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0127",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discusses combat kiting strategy."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0128",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0129",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains distance maintenance during battle."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0130",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Emphasizes the need for constant movement."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0131",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Approaches the first boss gate area."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0132",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Analyzes early crafting ingredient potential."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0133",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Weighs options regarding starting resources."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0134",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Observes boss arena gate."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0135",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Anticipates first boss battle."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0136",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Enthusiastic comment."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0137",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Brief reaction."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0138",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Starts first boss fight against Great Slime."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0139",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Initial reaction to heavy bullet-hell patterns."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0140",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Expresses optimism during combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0141",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent dodging sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0142",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Realizes boss fight difficulty."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0143",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Intense dodging with no voice commentary."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0144",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Formulates key tactic to avoid boss stomp damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0145",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Analyzes projectile and stomp attack patterns."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0146",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains Great Slime dodging mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0147",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Spoken word during action."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0148",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent combat with boss."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0149",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Fumbles spacing and takes heavy damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0150",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent gameplay section."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0151",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tries to stay positive after recovery."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0152",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Action reaction."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0153",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "More silent boss dodging."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0154",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Wishes for a longer-range weapon option."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0155",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet combat before death."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0156",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A tense close call with boss projectile waves."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0157",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Repetitive combat before defeat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0158",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Grunting upon taking damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0159",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dies to the boss and explains death gold-loss penalty."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0160",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Spoken reaction on spawn."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0161",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Decides to head back to the village for gear upgrades."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0162",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discusses mob respawning mechanics after death."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0163",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Formulates plan to farm respawned mobs."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0164",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Compares grinding loops with game progression."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0165",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Pause in dialogue."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0166",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Ending thought of explanation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0167",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Dead air during navigation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0168",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains focusing on character dodging rather than aiming."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0169",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silence during combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0170",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Stuttering/incomplete sentence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0171",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Stresses the importance of avoiding hits in bullet-hell games."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0172",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent mob clearing."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0173",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Identifies tough enemy waves in a new room."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0174",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Differentiates slime speed from bat speed."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0175",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Describes the fast jump mechanics of Big Mama Slimes."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0176",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Compares bat enemy speed to player speed."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0177",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silence during exploration."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0178",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Mentions difficulties in evading bats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0179",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent walk sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0180",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Weighs pros and cons of throwables vs melee."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0181",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Closing analysis of the throwable mechanic."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0182",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Arrives at Fairreach village and accesses the vault chest."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0183",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Examines town differences regarding crafting tables."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0184",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Confirms recipe availability remains consistent."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0185",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Examines iron melee crafting options."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0186",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Muttering about boss prep."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0187",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Begins talking to different village NPCs."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0188",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Learns about potion upgrades from Chef NPC."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0189",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Regrets not healing in boss fight, talks to Tavern NPC."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0190",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Opens merchant wares window."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0191",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Decides to continue saving gold."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0192",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finds a badge merchant and checks prices."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0193",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Identifies class archetypes in the badge system."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0194",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Speaks with Collector NPC."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0195",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovers treasure submission loop and locates bank."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0196",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovers bank mechanics to secure gold upon death."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0197",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Confirms bank function benefits."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0198",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discusses RPG habits of skipping dialogs."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0199",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Notes differences playing story vs action games."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0200",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Mentions propensity to rush dialogs."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0201",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Pondering weapon choices and finding the next path."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0202",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silence during exploration."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0203",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Actively looking for the blacksmith shop."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0204",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Talking to the blacksmith NPC about upgrading weapons."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0205",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Evaluating the option of crafting a new weapon."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0206",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The player reviews stats to decide if crafting is worthwhile."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0207",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Deciding on weapon types based on available materials."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0208",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "In-depth comparison of iron vs. shell weapon options."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0209",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "A brief filler word."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0210",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Reading out a recipe name without adding any new thought."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0211",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Mumbling."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0212",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Long silence while analyzing the UI."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0213",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Deciding to wait for better drops rather than spending resources too early."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0214",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Talking to NPC Gramps and learning about the Amberpath area."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0215",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reading out Gramps' dialogue about the glade's dangers."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0216",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Conversing with another town NPC, learning more world lore."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0217",
+    "label": "CUT",
+    "confidence": 0.7,
+    "rationale": "A generic greeting that leads into dialogue."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0218",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The NPC shares backstory about Dustcrag and kicking bouncy cacti."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0219",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "The end of NPC dialogue with a quiet transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0220",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Conversing with a wizard NPC to learn about magical weapon mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0221",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining how magic shards drop from enemies to enhance weapons."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0222",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "A helpful tips segment on gathering stars for weapon effectiveness."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0223",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Comparing the default strengths of magical and physical weapons."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0224",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the magic shard feedback loop in simpler terms."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0225",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Pondering the scaling potential of magic weapons."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0226",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet thinking moment."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0227",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Repeating a previous thought."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0228",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Fumbling with thoughts before moving."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0229",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovering a mysterious blue portal in the village."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0230",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Entering the blue portal to see where it leads."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0231",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "A high-tension moment as a puzzle challenge starts."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0232",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during the trial."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0233",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Just a filler question."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0234",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during the dodge trial."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0235",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet gameplay during the dodging challenge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0236",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent dodging sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0237",
+    "label": "CUT",
+    "confidence": 0.75,
+    "rationale": "One-word statement during a quiet phase."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0238",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet dodging challenge gameplay."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0239",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Predicting difficulty during silent gameplay."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0240",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet dodging segment."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0241",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Low-energy question during the puzzle."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0242",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during dodging."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0243",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "A repetitive comment about the dodging challenge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0244",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The player encourages himself as the difficulty ramps up."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0245",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "A charismatic and highly confident statement during intense dodging."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0246",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Highly expressive reaction to surviving the trial."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0247",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Energetic dodging reactions that maintain high viewer interest."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0248",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Hyping himself up as he dodges various projectile rings."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0249",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during complex dodging patterns."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0250",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Reacting to the introduction of a third obstacle."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0251",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A bold claim that he won't die on this first try."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0252",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Reacting to quick successive dodges."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0253",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during intense play."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0254",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "A simple shout during a successful dodge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0255",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Celebration of completing the challenge on his very first attempt."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0256",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Unlocking the Paladin's Light badge, a significant early boost."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0257",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Learning and explaining how badges work with fountains."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0258",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the conditions required to activate equipped badges."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0259",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quietly reading UI stats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0260",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reading out the specific full health requirements of Paladin's Light."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0261",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Brief pause as the screen transitions."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0262",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Evaluating the overall value of the newly obtained badge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0263",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "filler reaction phrase."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0264",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Positive reaction to obtaining a strong fire element badge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0265",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Strategizing on how to build around full HP mechanics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0266",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Analyzing enemy aggro ranges in the newly opened area."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0267",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0268",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Receiving a defense upgrade blessing from the shrine."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0269",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence while looking at the map."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0270",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Reading out a map object name."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0271",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Disregarding a non-interactive world object."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0272",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent exploration."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0273",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A surprising moment where the player realizes he cannot escape the screen boundaries."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0274",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during intense battle."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0275",
+    "label": "CUT",
+    "confidence": 0.7,
+    "rationale": "filler words."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0276",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Deductions about game constraints requiring room completion."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0277",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Reiterating that retreat is impossible in this action game."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0278",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Acknowledging the combat challenges and learning to remember flask heals."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0279",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Expressing mild frustration."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0280",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finding an Amethyst Staff drop which opens up a new build route."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0281",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet inventory check."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0282",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Realizing the Amethyst Staff drop was a reward from fighting mobs."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0283",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Reacting positively to multiple early-game drops."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0284",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Slight stutter/repetition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0285",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0286",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Comparing the Amethyst Staff and Pinewood Bow stats carefully."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0287",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Detailing magic scaling mechanics and target upgrades."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0288",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "A helpful explanation of how the Amethyst staff scales dynamically."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0289",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Expresses excitement to test out the newly obtained magic scaling."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0290",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Obtaining a Mega Plum which allows upgrading the player's heals."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0291",
+    "label": "CUT",
+    "confidence": 0.75,
+    "rationale": "Mumbled repetition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0292",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0293",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Identifying a dungeon entrance in Cradlewood."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0294",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Traversal without commentary."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0295",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Planning to explore outside paths to get ready for the boss rematch."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0296",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finding another chest in a corner of the map."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0297",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quietly opening a chest."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0298",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Obtaining Bowman's Hat which boosts range stats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0299",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reviewing Bowman's Hat stats and defense."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0300",
+    "label": "CUT",
+    "confidence": 0.75,
+    "rationale": "Filler word."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0301",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet traversing."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0302",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Traversal noise."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0303",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Shows the dynamic UI stat updates upon equipping the hat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0304",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Equipping and testing the magic weapon stats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0305",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Battle sounds with generic reactions."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0306",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Combat sounds with filler phrases."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0307",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet gameplay."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0308",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Filler word."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0309",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Recovers from bad damage phase and gets used to the staff."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0310",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0311",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Mumbling."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0312",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Pondering the scaling efficiency and whether to invest in magic."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0313",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0314",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Repetitive thought."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0315",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent fight."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0316",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Combat sounds with filler phrases."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0317",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Combat sounds."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0318",
+    "label": "CUT",
+    "confidence": 0.7,
+    "rationale": "Reacting to taking hits."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0319",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0320",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "generic reaction to dying."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0321",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hyping himself up after a death, determined to push forward."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0322",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Traversal noise."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0323",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the penalty of dying and having to re-clear previous rooms."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0324",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0325",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Commentary on taking hits and testing the magic wand's output."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0326",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet fight sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0327",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Observing the magic weapon's damage buff after gathering stars."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0328",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0329",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains how the healing pot upgrades and recovers HP scaling."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0330",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "mumbled statement."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0331",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent traversing."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0332",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Noticeable fire rate scaling in real-time."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0333",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Understanding the core loop of picking up magic shards."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0334",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Consolidated explanation of how stars increase weapon attack speed."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0335",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Detailing fire-rate increases vs. flat damage scaling."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0336",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Slight skepticism on the efficiency of the staff over standard bows."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0337",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Deciding on weapon choice for upcoming fights."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0338",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Getting another shrine defense buff."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0339",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Switching to the Pinewood Bow due to superior raw damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0340",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Detailed comparison of Bow vs. Amethyst Staff stats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0341",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Generic combat reaction."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0342",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Frustrated with dumb mistakes, promising to perform better."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0343",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "A highly confident promise to showcase actual skill."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0344",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Upbeat commentary as he prepares to showcase better gameplay."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0345",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Humorous defense of his own skills."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0346",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0347",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Identifying pink slimes as primary high-threat targets."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0348",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "generic combat reactions."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0349",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet fight sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0350",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Speculating on whether hardcore difficulty makes mobs more aggressive."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0351",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Mumbling."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0352",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "repetition of thoughts."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0353",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Finding the positive in wave clearing (getting more money/drops)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0354",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Planning a strategic teleport back to Fairreach to craft before boss rematch."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0355",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0356",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Filler word."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0357",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Traversal without talking."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0358",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Selecting a teleport destination to clear remaining paths."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0359",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Traversal noise."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0360",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the map path strategy and upcoming boss prep."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0361",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0362",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quietly traversing rooms."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0363",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet map traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0364",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during exploration."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0365",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence while reading the map."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0366",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The player decides to bank his gold to protect against another death penalty."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0367",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining why banking gold is a crucial step before tough boss fights."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0368",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Short filler phrase."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0369",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Fumbling briefly with thoughts."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0370",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0371",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "generic traversal commentary."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0372",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "mumbled thoughts."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0373",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Decides to craft the Snail Rod and upgrade armor to survive the boss."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0374",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Detailed comparison of Snail Rod vs Bow stats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0375",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Noticing Snail Rod advantages (bounce, high range)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0376",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the bouncing shot mechanics of Snail Rod."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0377",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Short filler phrase."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0378",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quietly traversing menu screens."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0379",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Shows crafting a physical upgrade: Iron Bow vs Snail Rod."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0380",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silence as menu is navigated."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0381",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent traversal of UI."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0382",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "mumbling."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0383",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during UI traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0384",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Short thought transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0385",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finalizing crafting Snail Rod and showcasing the crafting animation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0386",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reviewing weapon stats after successful Snail Rod crafting."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0387",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during menu selection."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0388",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Highlighting Snail Rod's excellent range stats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0389",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Compares stats of newly discovered hats."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0390",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Filler word."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0391",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Shows the crafting animation of the Iron Plate Body."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0392",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Crafting the Shell Helmet to maximize early-game survivability."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0393",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Shows the crafting animation of the Shell Helmet."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0394",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Equipping full set of armor, realizing total defense is now 10."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0395",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Reactions to new armor stats and preparing for rematch."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0396",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Testing out Snail Rod's bouncing projectiles in town."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0397",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Shows the bouncing trajectory of Snail Rod shots."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0398",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Excitement about Snail Rod's unique utility."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0399",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Upgrading the healing brew potency with the Chef NPC."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0400",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Conversing with Chef NPC to trigger brew upgrade."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0401",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Upbeat reaction to upgrading healing pot."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0402",
+    "label": "CUT",
+    "confidence": 0.75,
+    "rationale": "Mumbled repetition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0403",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during upgrade menu animation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0404",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Obtaining Healing Brew Level 1; a necessary upgrade before the boss."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0405",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Checking the potion shop for further upgrades."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0406",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Inspecting potion shop inventory to find stat-boosting items."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0407",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Determining that current gear is sufficient to face the boss."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0408",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Teleporting to the Cradlewood fountain closest to the boss."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0409",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "rematched setup: heading down to re-face the Great Slime."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0410",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Traversal noise."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0411",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Quick battle showcase with newly upgraded Snail Rod."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0412",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during wave clearing."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0413",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet fight sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0414",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence as player finishes a wave."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0415",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finding another chest containing a Wooden Spear (armor pen)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0416",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quietly opening chest."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0417",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Evaluating Wooden Spear stats (60 damage + armor pen)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0418",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet menu interaction."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0419",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Strategizing on weapon swapping: Spear for close combat, Snail Rod for range."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0420",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Brief silence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0421",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finding the second challenge portal and preparing for a tougher trial."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0422",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0423",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Reading out count numbers during a silent challenge phase."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0424",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent dodging sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0425",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet interval during the dodging test."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0426",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent gameplay."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0427",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "A repetitive comment about counting obstacles."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0428",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Trial difficulty increase: dodges get faster."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0429",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Observing faster projectile speed during the second trial."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0430",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent dodging sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0431",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A close call during the second puzzle dodging challenge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0432",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence during dodging."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0433",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The player takes a hit but recovers immediately."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0434",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent dodging sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0435",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Expressing anxiety about the density of the projectiles."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0436",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Active feedback on the speed scaling of the dodging challenge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0437",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Surviving highly dense bullet-hell patterns with commentary."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0438",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "High-intensity dodging commentary that keeps the viewer engaged."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0439",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Completes the second puzzle and unlocks the Blue Ribbon badge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0440",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reading out Blue Ribbon badge details (+1 protection heart)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0441",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Evaluating the extra heart buffer as highly useful for boss rematches."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0442",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explaining the equipped badge conditions before entering the boss room."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0443",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet menu navigation."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0444",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Traversing back to boss."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0445",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Traversing corridors silently."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0446",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Testing if the protection heart enables Paladin's Light fire damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0447",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet corridor traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0448",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Rematch starts! Battle with the Great Slime is initiated."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0449",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Implementing the swapping strategy (Melee spear vs range wand)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0450",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silence during intense battle."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0451",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent dodging of boss projectiles."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0452",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Observing boss patterns: counting jumps before attacks."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0453",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Successfully executing melee strikes during boss stun phases."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0454",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet gameplay during boss combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0455",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silence as boss pattern cycles."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0456",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Great Slime defeated! A highly rewarding climax to the episode."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0457",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Expressive victory celebration after defeating the boss."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0458",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Inspecting boss drops: Heart Container and Heart Clover."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0459",
+    "label": "CUT",
+    "confidence": 0.75,
+    "rationale": "Fumbling briefly with dialogue."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0460",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Reading out Heart Clover properties (+HP drops on low health)."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0461",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Evaluating how Heart Clover fits into the current build."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0462",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quietly traversing back to the town."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0463",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discussing build variety and the randomized nature of upgrades."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0464",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Short thought transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0465",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Wrapping up Episode 1 and setting expectations for Episode 2."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0466",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The player signs off and invites viewers to like, comment, and subscribe."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0467",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "End screen and social media links."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0468",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discovers Blue Ribbon badge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0469",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Realizes it awards an extra heart."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0470",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains badge activation at shrines."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0471",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Corrects previous thought on equipping badges."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0472",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Affirms step completion."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0473",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Examines synergies between protection hearts and fire damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0474",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent dodging during traversal."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0475",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Confirms fire damage synergy is working."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0476",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet pathing through zone."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0477",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discusses ranged boss strategies."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0478",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent combat sequence."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0479",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Analyzes weapon hit range during boss fight."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0480",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Finds opening to switch to melee damage."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0481",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent battle micro-management."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0482",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Plans a quick spell transition."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0483",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Implements strategic range-switches during boss movements."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0484",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Notes positive progress with boss health bar."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0485",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Intense silent dodging."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0486",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Filler utterance during action."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0487",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tracks boss jumps to time melee opportunities."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0488",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent dodging of slimes."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0489",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Admits slot mix-up but continues combat."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0490",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet fight sequences."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0491",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Short filler syllable."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0492",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Uses ricochet weapon to optimize combat space."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0493",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent final hits."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0494",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Defeats the first boss successfully."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0495",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Enthusiastic celebratory reaction."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0496",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Examines first boss drops."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0497",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Identifies heart rewards."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0498",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Collects a Heart Container."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0499",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Unlocks the Heart Clover badge."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0500",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Explains badge limits and slots."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0501",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Pours over badge inventory."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0502",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Wonders if drop lists are randomized."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0503",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Speculates on leveling drops."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0504",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Provides a summary of the first episode."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0505",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Standard YouTube outro with call to actions."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0506",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Polished end-slate with visual graphics."
+  },
+  {
+    "segment_id": "ALL THESES NEW WEPONS!! \uff5c Archvale Ep #1 [J_ZGFlqkyNI]_0507",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Closing music and graphic card."
+  }
+]

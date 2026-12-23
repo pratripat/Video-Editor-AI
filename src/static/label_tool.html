@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Label Tool — hand-labeling eval set</title>
+<style>
+  :root {
+    --keep: #2e7d32;
+    --cut: #c62828;
+    --none: #bdbdbd;
+    --sel: #1565c0;
+    --bg: #f5f6f8;
+    --panel: #ffffff;
+    --border: #d0d4da;
+    --text: #1f2430;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0; font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg); color: var(--text); font-size: 14px;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  header {
+    flex: none; padding: 8px 16px; background: var(--panel); border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  }
+  header h1 { font-size: 15px; margin: 0; }
+  select, button { font: inherit; padding: 5px 9px; border: 1px solid var(--border);
+    border-radius: 6px; background: var(--panel); cursor: pointer; }
+  button:hover { background: #eef1f5; }
+  button.primary { background: var(--sel); color: #fff; border-color: var(--sel); }
+  button.primary:hover { background: #0d4f9e; }
+  button.keep { background: var(--keep); color: #fff; border-color: var(--keep); }
+  button.cut { background: var(--cut); color: #fff; border-color: var(--cut); }
+  button:disabled { opacity: 0.45; cursor: default; }
+  .skip-label { display: flex; align-items: center; gap: 6px; font-size: 13px; cursor: pointer; user-select: none; }
+  #status { color: #555; font-size: 13px; margin-left: auto; }
+  #player-wrap { flex: none; background: #000; }
+  video { display: block; width: 100%; max-height: 44vh; margin: 0 auto; background: #000; }
+  main { flex: 1; min-height: 0; display: flex; gap: 14px; padding: 14px; }
+  #timeline-panel, #detail-panel { background: var(--panel); border: 1px solid var(--border);
+    border-radius: 8px; padding: 12px; }
+  #timeline-panel { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; overflow-y: auto; }
+  #detail-panel { flex: none; width: 320px; overflow-y: auto; }
+  @media (max-width: 900px) { main { flex-direction: column; } #detail-panel { width: auto; } }
+  .window-head { display: flex; justify-content: space-between; align-items: baseline;
+    margin: 10px 0 4px; font-weight: 600; font-size: 13px; }
+  .timeline { display: flex; gap: 4px; overflow-x: auto; background: #edeff2;
+    border: 1px solid var(--border); border-radius: 6px; padding: 5px; }
+  .seg { flex: none; position: relative; width: 66px; height: 54px; border-radius: 5px;
+    cursor: pointer; border: 1px solid rgba(0,0,0,.18); transition: filter .1s;
+    display: flex; align-items: flex-end; justify-content: center; }
+  .seg:hover { filter: brightness(1.15); }
+  .seg .num { position: absolute; top: 3px; left: 0; right: 0; text-align: center;
+    font-size: 12px; font-weight: 700; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.75); }
+  .seg .lbl { font-size: 10px; color: #fff; text-shadow: 0 1px 2px rgba(0,0,0,.7); padding-bottom: 3px; }
+  .seg.keep { background: var(--keep); }
+  .seg.cut { background: var(--cut); }
+  .seg.none { background: var(--none); }
+  .seg.weak { filter: saturate(0.5); }
+  .seg.sel { outline: 3px solid var(--sel); outline-offset: -2px; z-index: 2; }
+  .seg.confirmed { box-shadow: inset 0 0 0 2px rgba(0,0,0,.35); }
+  .transcript-strip { display: flex; gap: 4px; overflow-x: auto; padding: 3px 0 8px; }
+  .tsc { flex: none; width: 66px; min-height: 34px; font-size: 10px; line-height: 1.3;
+    overflow: hidden; border: 1px solid var(--border); border-radius: 4px; padding: 2px 4px; background: #f2f4f7; }
+  .tsc:hover { background: #e3e7ee; cursor: pointer; }
+  #selected-info { margin-top: 4px; }
+  #selected-info .row { margin: 6px 0; }
+  #transcript-full { background: #f2f4f7; border: 1px solid var(--border); border-radius: 6px;
+    padding: 8px; min-height: 44px; max-height: 200px; overflow: auto; white-space: pre-wrap; }
+  .keys { color: #777; font-size: 12px; margin-top: 10px; }
+  .kbd { background: #eef1f5; border: 1px solid var(--border); border-radius: 3px;
+    padding: 1px 5px; font-family: ui-monospace, monospace; }
+  .toggle-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
+  #preview-note { font-size: 12px; color: #777; margin-top: 8px; }
+  .progress { margin: 2px 0 4px; font-size: 12px; color: #555; }
+  #hint { margin: 2px 0; font-size: 12px; color: #555; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Label Tool</h1>
+  <select id="video-select" aria-label="video"><option value="">Select a video…</option></select>
+  <span id="video-meta"></span>
+  <label class="skip-label" title="While playing, skip ahead past segments labeled CUT">
+    <input type="checkbox" id="skip-toggle"> Skip CUT
+  </label>
+  <span id="status"></span>
+</header>
+
+<div id="player-wrap"><video id="video" controls preload="metadata"></video></div>
+
+<main>
+  <section id="timeline-panel">
+    <div class="progress" id="progress"></div>
+    <div id="hint">Click a segment to seek + play it. <span class="kbd">k</span>/<span class="kbd">c</span>/<span class="kbd">s</span> label the selected segment.</div>
+    <div id="windows"></div>
+  </section>
+
+  <aside id="detail-panel">
+    <h3 style="margin-top:0">Selected segment</h3>
+    <div id="selected-info">Nothing selected yet.</div>
+  </aside>
+</main>
+
+<script>
+"use strict";
+
+const video = document.getElementById("video");
+const statusEl = document.getElementById("status");
+const windowsEl = document.getElementById("windows");
+const selectEl = document.getElementById("video-select");
+const progressEl = document.getElementById("progress");
+const hintEl = document.getElementById("hint");
+
+let state = {
+  videoId: null,
+  duration: 0,
+  segments: [],        // full list, sorted by start
+  windows: [],         // {start, end, segment_ids}
+  selectedId: null,
+  skipCuts: false,
+  preview: null,       // {start, end} when preview-in-context active
+  isPlaying: false,
+};
+
+const segById = () => {
+  const m = new Map();
+  for (const s of state.segments) m.set(s.segment_id, s);
+  return m;
+};
+
+// Effective label: a confirmed hand label wins; else the weak label (the
+// pre-populated starting state); else "NONE".
+function effectiveLabel(seg) {
+  if (seg.confirmed && seg.hand_label) return seg.hand_label;
+  if (seg.weak_label) return seg.weak_label;
+  return "NONE";
+}
+
+function fmtTime(t) {
+  t = Math.max(0, Math.floor(t));
+  const h = Math.floor(t / 3600), m = Math.floor((t % 3600) / 60), s = t % 60;
+  return h ? `${h}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`
+           : `${m}:${String(s).padStart(2,"0")}`;
+}
+
+function setStatus(msg) {
+  statusEl.textContent = msg || "";
+}
+
+// ---------------------------------------------------------------------------
+// Data loading
+// ---------------------------------------------------------------------------
+
+async function loadVideos() {
+  const res = await fetch("/api/videos");
+  const videos = await res.json();
+  selectEl.innerHTML = '<option value="">Select a video…</option>';
+  for (const v of videos) {
+    const opt = document.createElement("option");
+    opt.value = v.video_id;
+    opt.textContent = `${v.video_id}  (${v.n_segments} segs, ${fmtTime(v.duration)})`;
+    selectEl.appendChild(opt);
+  }
+}
+
+async function loadVideo(videoId) {
+  setStatus("Loading…");
+  const enc = encodeURIComponent(videoId);
+  const [segRes, winRes] = await Promise.all([
+    fetch(`/api/segments/${enc}`),
+    fetch(`/api/windows/${enc}`),
+  ]);
+  if (!segRes.ok || !winRes.ok) { setStatus("Failed to load video"); return; }
+  const segData = await segRes.json();
+  const winData = await winRes.json();
+
+  state.videoId = videoId;
+  state.segments = segData.segments;
+  state.duration = winData.duration;
+  state.windows = winData.windows;
+  state.selectedId = null;
+  state.preview = null;
+  state.skipCuts = false;
+  const skipToggle = document.getElementById("skip-toggle");
+  if (skipToggle) skipToggle.checked = false;  // created on first selection
+  video.src = `/video/${enc}`;
+  video.load();
+
+  renderTimeline();
+  renderSelected();
+  setStatus(`${state.segments.length} segments loaded`);
+}
+
+// ---------------------------------------------------------------------------
+// Rendering
+// ---------------------------------------------------------------------------
+
+function renderTimeline() {
+  windowsEl.innerHTML = "";
+  progressEl.textContent = state.windows.length
+    ? `${state.windows.length} window(s) · ${state.windows.reduce((n,w)=>n+w.segment_ids.length,0)} segments to review`
+    : "";
+
+  const byId = segById();
+  const globalIdx = new Map(state.segments.map((s, i) => [s.segment_id, i + 1]));
+
+  for (const win of state.windows) {
+    const winSegs = win.segment_ids.map(id => byId.get(id)).filter(Boolean);
+
+    const head = document.createElement("div");
+    head.className = "window-head";
+    head.innerHTML = `<span>Window ${win.index + 1}  ·  ${fmtTime(win.start)} – ${fmtTime(win.end)}</span>
+                      <span>${winSegs.filter(s=>s.confirmed).length}/${winSegs.length} confirmed</span>`;
+    windowsEl.appendChild(head);
+
+    // Segment strip: one fixed-width, numbered block per segment, scrollable
+    // horizontally. Green = KEEP, red = CUT (from the weak label until the
+    // reviewer confirms a hand label, which then takes over).
+    const tl = document.createElement("div");
+    tl.className = "timeline";
+    for (const seg of winSegs) {
+      const el = document.createElement("div");
+      el.className = "seg " + classForLabel(effectiveLabel(seg))
+                   + (seg.confirmed ? " confirmed" : " weak")
+                   + (seg.segment_id === state.selectedId ? " sel" : "");
+      el.title = `${seg.segment_id}  [${fmtTime(seg.start)} – ${fmtTime(seg.end)}]  ${seg.transcript || "[no speech]"}`;
+      const num = document.createElement("span");
+      num.className = "num";
+      num.textContent = globalIdx.get(seg.segment_id) || "";
+      const lbl = document.createElement("span");
+      lbl.className = "lbl";
+      lbl.textContent = effectiveLabel(seg) === "NONE" ? ""
+        : (seg.confirmed ? effectiveLabel(seg)[0] + "✓" : effectiveLabel(seg)[0]);
+      el.appendChild(num);
+      el.appendChild(lbl);
+      el.addEventListener("click", () => { selectSegment(seg.segment_id); seekTo(seg.start); video.play(); });
+      tl.appendChild(el);
+    }
+    windowsEl.appendChild(tl);
+
+    // Transcript strip aligned under each block (same fixed widths).
+    const ts = document.createElement("div");
+    ts.className = "transcript-strip";
+    for (const seg of winSegs) {
+      const t = document.createElement("div");
+      t.className = "tsc";
+      t.textContent = seg.transcript ? seg.transcript.replace(/\s+/g, " ").trim() : "[silence]";
+      t.title = `${seg.segment_id}: ${seg.transcript || "[silence]"}`;
+      t.addEventListener("click", () => { selectSegment(seg.segment_id); seekTo(seg.start); video.play(); });
+      ts.appendChild(t);
+    }
+    windowsEl.appendChild(ts);
+  }
+}
+
+function classForLabel(label) {
+  if (label === "KEEP") return "keep";
+  if (label === "CUT") return "cut";
+  return "none";
+}
+
+function selectSegment(segmentId) {
+  state.selectedId = segmentId;
+  // Re-highlight timeline (cheap full re-render is fine for a dev tool).
+  for (const el of windowsEl.querySelectorAll(".seg")) {
+    el.classList.toggle("sel", el.title.startsWith(segmentId));
+  }
+  renderSelected();
+}
+
+function renderSelected() {
+  const info = document.getElementById("selected-info");
+  if (!state.selectedId) {
+    info.innerHTML = "Nothing selected yet.<div class='keys'>Click a timeline block to seek + select.</div>";
+    return;
+  }
+  const byId = segById();
+  const seg = byId.get(state.selectedId);
+  if (!seg) return;
+
+  const eff = effectiveLabel(seg);
+  const cols = { KEEP: "#2e7d32", CUT: "#c62828", NONE: "#777" };
+
+  info.innerHTML = `
+    <div class="row"><b>${seg.segment_id}</b>  [${fmtTime(seg.start)} – ${fmtTime(seg.end)}]</div>
+    <div class="row">Effective: <b style="color:${cols[eff]}">${eff}</b>
+      ${seg.confirmed ? "· <b>hand-confirmed</b>" : seg.weak_label ? "· weak (not yet confirmed)" : "· unlabeled"}</div>
+    <div class="toggle-row">
+      <button id="btn-keep" class="keep">KEEP</button>
+      <button id="btn-cut" class="cut">CUT</button>
+      <button id="btn-skip">SKIP</button>
+      <button id="btn-preview" class="primary">Preview in context</button>
+    </div>
+    <div id="transcript-full">${escapeHtml(seg.transcript || "[no speech / silence]")}</div>
+    <div id="preview-note"></div>
+  `;
+
+  document.getElementById("btn-keep").onclick = () => saveLabel("KEEP");
+  document.getElementById("btn-cut").onclick = () => saveLabel("CUT");
+  document.getElementById("btn-skip").onclick = () => saveLabel("SKIP");
+  document.getElementById("btn-preview").onclick = () => previewInContext(seg);
+}
+
+function escapeHtml(s) {
+  return s.replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+}
+
+// ---------------------------------------------------------------------------
+// Label saving (immediate autosave)
+// ---------------------------------------------------------------------------
+
+async function saveLabel(label) {
+  if (!state.selectedId) return;
+  const enc = encodeURIComponent(state.videoId);
+  const segEnc = encodeURIComponent(state.selectedId);
+  const res = await fetch(`/api/label/${enc}/${segEnc}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ label }),
+  });
+  if (!res.ok) { setStatus(`Save failed (${res.status})`); return; }
+  const byId = segById();
+  const seg = byId.get(state.selectedId);
+  seg.hand_label = label;
+  seg.confirmed = true;
+  renderTimeline();
+  renderSelected();
+  setStatus(`${state.selectedId} → ${label} (saved)`);
+}
+
+// ---------------------------------------------------------------------------
+// Playback helpers
+// ---------------------------------------------------------------------------
+
+function segAtTime(t) {
+  return state.segments.find(s => t >= s.start && t < s.end) || null;
+}
+
+function seekTo(t) {
+  video.currentTime = Math.min(t, state.duration - 0.05);
+}
+
+function nextNonCutStart(fromSeg) {
+  const sorted = state.segments.slice().sort((a, b) => a.start - b.start);
+  const idx = sorted.findIndex(s => s.segment_id === fromSeg.segment_id);
+  for (let i = idx + 1; i < sorted.length; i++) {
+    if (effectiveLabel(sorted[i]) !== "CUT") return sorted[i].start;
+  }
+  return null; // nothing left — let playback end naturally
+}
+
+// Skip-CUT: when crossing into a CUT segment during normal playback, jump to
+// the next non-CUT segment. Disabled while preview-in-context is active.
+function onTimeUpdate() {
+  if (state.preview) {
+    if (video.currentTime >= state.preview.end) {
+      video.pause();
+      state.preview = null;
+      const note = document.getElementById("preview-note");
+      if (note) note.textContent = "Preview ended.";
+    }
+    return;
+  }
+  if (!state.skipCuts) return;
+  const seg = segAtTime(video.currentTime);
+  if (seg && effectiveLabel(seg) === "CUT") {
+    const next = nextNonCutStart(seg);
+    if (next !== null) video.currentTime = next;
+  }
+}
+
+// Preview-in-context: play a few seconds before through a few seconds after a
+// CUT segment, WITHOUT skip logic, so the labeler judges it in place.
+function previewInContext(seg) {
+  const ctxBefore = 3, ctxAfter = 3;
+  const start = Math.max(0, seg.start - ctxBefore);
+  const end = Math.min(state.duration, seg.end + ctxAfter);
+  state.preview = { start, end };
+  video.currentTime = start;
+  video.play();
+  const note = document.getElementById("preview-note");
+  if (note) note.textContent =
+    `Previewing ${fmtTime(start)} – ${fmtTime(end)} (${seg.segment_id} in context). Pause to exit.`;
+}
+
+// ---------------------------------------------------------------------------
+// Events
+// ---------------------------------------------------------------------------
+
+selectEl.addEventListener("change", () => {
+  if (selectEl.value) loadVideo(selectEl.value);
+});
+
+document.getElementById("skip-toggle").addEventListener("change", (e) => {
+  state.skipCuts = e.target.checked;
+  hintEl.textContent = state.skipCuts
+    ? "Skip-CUT active: playback jumps over segments whose label is CUT."
+    : "Click a segment to seek + play it.";
+});
+
+document.addEventListener("keydown", (e) => {
+  if (!state.selectedId) return;
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+  const k = e.key.toLowerCase();
+  if (k === "k") { saveLabel("KEEP"); }
+  else if (k === "c") { saveLabel("CUT"); }
+  else if (k === "s") { saveLabel("SKIP"); }
+});
+
+video.addEventListener("timeupdate", onTimeUpdate);
+video.addEventListener("play", () => { state.isPlaying = true; });
+video.addEventListener("pause", () => { state.isPlaying = false; });
+
+// ---------------------------------------------------------------------------
+// Init
+// ---------------------------------------------------------------------------
+
+loadVideos().then(() => {
+  const params = new URLSearchParams(window.location.search);
+  const v = params.get("video");
+  if (v) {
+    selectEl.value = v;
+    loadVideo(v);
+  }
+});
+</script>
+</body>
+</html>

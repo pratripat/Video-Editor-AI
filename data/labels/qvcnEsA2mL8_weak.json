@@ -1,0 +1,6002 @@
+[
+  {
+    "segment_id": "qvcnEsA2mL8_0000",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Stand-off and hunter introduction at the start of manhunt."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0001",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The chase starts and players are on the move."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0002",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to catch up to Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0003",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes it past the village with hunters hot on his tail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0004",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream jumps into the ravine with intense action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0005",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters react with shock as Dream falls down into the ravine."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0006",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Resource gathering and tense dialogue while in the ravine."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0007",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream desperately harvests a tree inside the ravine while hunters close in."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0008",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tension rises as Dream crafts wood planks while trapped."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0009",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream navigates the dangers of lava and blocks."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0010",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Slow mining sequence with repetitive action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0011",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Repetitive resource gathering and slow pacing."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0012",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "BadBoyHalo brings resources to George, advancing the setup."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0013",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George and hunters prepare tools and food to hunt Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0014",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Slower section showing redundant tool crafting."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0015",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet segment with no significant development."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0016",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Tense coordination regarding water and sticks."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0017",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George asks for sticks to build weapons."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0018",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Hunters share resources to gear up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0019",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Crafting weapons and setting up tools."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0020",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The team charges ahead to search for Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0021",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters navigate the ravine and lava flows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0022",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Exciting chase inside the caves with high stakes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0023",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet search with low narrative momentum."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0024",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Repetitive wandering around cave corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0025",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Slower-paced crafting and mining."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0026",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Player stuck in cobweb, slowing down the pace."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0027",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quiet and repetitive cave movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0028",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Active planning on shielding and weapon choice."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0029",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters hear Dream digging nearby."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0030",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Shock reaction as Dream escapes up to the surface."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0031",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Sapnap gets excited after finding valuable diamonds."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0032",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating gear based on the diamond discovery."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0033",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Banter between hunters about getting stacked."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0034",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Slow mining of secondary resources."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0035",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters react with excitement to their new armor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0036",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Planning the next move to ascend and find Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0037",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Using the compass to locate Dream's height."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0038",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Navigating the vertical cave shafts."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0039",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters realize Dream is towering high."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0040",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Fast-paced climbing and tunneling sequence."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0041",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Banter about block placement and pathfinding."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0042",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters rush to keep up with Dream's ascent."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0043",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tracking Dream as he hides on the surface structures."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0044",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Witty banter regarding swimming and escaping."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0045",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating via the compass to see which direction to turn."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0046",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Narrowing down Dream's exact position."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0047",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters break out to the surface to spot Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0048",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Scanning the horizons and spotting structures."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0049",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Exciting chase over the hills after seeing Dream's nametag."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0050",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter regarding Dream's clever height plays."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0051",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Spotted a second ravine and adjusting paths."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0052",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Navigating a tricky cliffside."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0053",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A jump-scare creeper causes panic and laughter."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0054",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Coordinating bridge building to cross the ravine."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0055",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters analyze where the compass is pointing."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0056",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find a bridge built by Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0057",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Active traversal of the bridge with some humor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0058",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Slightly sneaky movement by George."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0059",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Spotted Dream's trail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0060",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a close escape, leaving the hunters behind."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0061",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as George spots Dream's nametag."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0062",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tension rises as George questions why Dream is shifting."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0063",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Hunters try to figure out which direction Dream went."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0064",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George claims Dream went up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0065",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Screaming about Dream's height plays."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0066",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Sharing coordinates to meet back up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0067",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George and Sapnap argue about Dream's trajectory."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0068",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dealing with gravel and standard blocks."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0069",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Quiet moment setting up the chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0070",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Spotting Dream's nametag lower in the cave."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0071",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap and George dig downward to follow Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0072",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters run through a tunnel following the compass."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0073",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordination and navigation in tight cave spaces."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0074",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George breaks into another part of the ravine."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0075",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George grabs some iron while exploring."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0076",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Keeping up the pace while chasing Dream's trail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0077",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Searching the dark cave corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0078",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George thinks he saw Dream's nametag."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0079",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George realizes Dream is on the surface."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0080",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells at Sapnap to dig out."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0081",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George exits the ravine into a river."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0082",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George chases Dream across the open field."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0083",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George quickly crafts a shield to protect himself."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0084",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George gasps as he sees Dream's armor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0085",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters react with absolute shock to Dream's diamond gear."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0086",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter about Dream's luck in the mineshaft."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0087",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a tactical retreat."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0088",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Coordinating food gather during the chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0089",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Humorous banter about Dream's speed."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0090",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs trees to escape, hunters react."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0091",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tracking Dream as he builds a tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0092",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Hunters realize they have enough food to wait Dream out."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0093",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating bed placement to set spawns near Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0094",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Quietly setting up a small base under the tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0095",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Smelting iron to upgrade the hunters' gear."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0096",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Managing inventory while waiting."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0097",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Checking on Dream's tower to see if he's still there."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0098",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters notice Dream lighting a furnace on top."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0099",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters start towering up to meet Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0100",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating wood and blocks to build safely."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0101",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Ensuring Dream doesn't have a bow to shoot them down."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0102",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he watches the hunters build up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0103",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George gets a shield as the tension peaks."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0104",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating closely as they reach the top of the tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0105",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream stares down the hunters with high suspense."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0106",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Exciting climax as a hunter jumps off to reset."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0107",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters respawn and mine more blocks quickly."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0108",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating resources for the next attempt."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0109",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Upgrading armor to survive Dream's attacks."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0110",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "High-intensity gasps as they prepare to fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0111",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Quiet interlude with no dialogue."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0112",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters complain about being stuck on the tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0113",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters spot Dream moving."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0114",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating to corner Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0115",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "High-intensity confrontation at the top of the tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0116",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream uses his shield tactically to block a hunter."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0117",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream executes an insane move, shocking the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0118",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Screaming and laughter as Dream survives with a boat MLG."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0119",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters marvel at Dream's boat MLG skill."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0120",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George suggests regrouping to get better gear."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0121",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Coordinating coordinates after falling down."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0122",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Deciding to go to the ruined portal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0123",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Hunters make their way to the portal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0124",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Tension as hunters search for iron near the portal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0125",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George finds a golden apple."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0126",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A creeper explodes nearby, causing George to scream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0127",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George's heart is racing after the explosion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0128",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters interrogate Dream on how he crafted the boat so fast."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0129",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream explains his MLG boat strategy."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0130",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters are shocked to learn Dream used a crafting table on the tower wall."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0131",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as the hunters accuse Dream of trolling."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0132",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters refuse to believe Dream's insane play."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0133",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Hunters refocus on gathering iron."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0134",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discussing how to prevent Dream from setting traps."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0135",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dropping items to coordinate smelting."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0136",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as hunters melt their iron together."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0137",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Sapnap claims he has enough iron for himself."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0138",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating to make full iron armor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0139",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Sapnap crafts iron boots."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0140",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Witty banter as Dream gets a stone age achievement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0141",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Coordinating strings for bow crafting."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0142",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters plan to hunt spiders for string."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0143",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters rush to finish smelting and start the chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0144",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Quiet segment with no narrative progress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0145",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Sapnap notices something on the map."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0146",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to check out a cave."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0147",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters find a massive vein of diamonds."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0148",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters celebrate finding diamonds and get achievements."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0149",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George suggests getting full diamond armor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0150",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap steals some iron to craft tools."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0151",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George crafts a bucket with the stolen iron."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0152",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters gasp as they hear a strange sound."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0153",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter about Dream's presence in the cave."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0154",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George asks Sapnap to make him a diamond pick."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0155",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter about how massive the cave is."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0156",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap complains about his mic being messed up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0157",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap kills a zombie while George mines."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0158",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap finds even more diamonds."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0159",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters run into multiple creepers and scream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0160",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "A creeper jumps down, causing absolute chaos."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0161",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George laughs about how they almost died."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0162",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters gather iron to craft more tools."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0163",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to leave the cave."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0164",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Another creeper blocks the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0165",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George mines coal to make torches."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0166",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George asks if anyone has leather for books."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0167",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap coordinates item drops."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0168",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George gets a bucket of water."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0169",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George thinks he saw Dream's trail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0170",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he collects materials."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0171",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream builds a nether portal and lights it."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0172",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream enters the Nether, advancing the narrative."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0173",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters follow Dream's coordinates."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0174",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's coordinates are shared among hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0175",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters prepare to enter the Nether portal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0176",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George goes through the portal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0177",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: he starts enchanting his gear."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0178",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream crafts high-tier armor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0179",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters enter the Nether and coordinate their attack."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0180",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George and Sapnap enchant their diamond pickaxes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0181",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Humorous banter as Dream enchants a chicken."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0182",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's tracks are found by George."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0183",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream prepares for the ultimate stand-off."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0184",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silent section of Dream mining in Nether."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0185",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters approach a nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0186",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George confirms the fortress is looted."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0187",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Setting up respawn beds near the fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0188",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Entering the fortress with shields raised."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0189",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns about possible traps."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0190",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters check the floor for pressure plates."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0191",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Coordinating inside the red fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0192",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters realize Dream has been there recently."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0193",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap finds some cobblestone trails."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0194",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordination to look above and below."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0195",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters spot a massive glitch in the map."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0196",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George tells everyone to follow the cobblestone."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0197",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters track Dream's path through a corner."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0198",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Searching for Dream's cobblestone path."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0199",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Traversing the dark hallways of the fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0200",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George gasps as he sees something."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0201",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters are lost and try to coordinate."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0202",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters complain about the compass bugging."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0203",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters decide to set up a spawn point."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0204",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silent section of traversal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0205",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George confirms Dream went through."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0206",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Banter as they navigate the maze."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0207",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George claims he is in the middle of nowhere."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0208",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters spot red soul sand."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0209",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating positions near the nether wart garden."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0210",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George tells Sapnap to stop and listen."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0211",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Callahan is asked to fix the buggy plugin."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0212",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George replies about the plugin mechanics."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0213",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George tells Callahan to fix the plugin."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0214",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating nether commands to reset compasses."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0215",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as hunters try the simplest command."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0216",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silent section waiting for command."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0217",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George sees an x on the compass."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0218",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George confirms the x is working now."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0219",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating compass directions in the Nether."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0220",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters confirm the compass plugin is fully functional."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0221",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: he realizes the hunters are coming and flees."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0222",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters search for Dream's trail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0223",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George and Sapnap argue about the best route."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0224",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Deciding to take different paths to corner Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0225",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordinating search paths."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0226",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap claims Dream went a specific way."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0227",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters navigate a steep cliff inside the fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0228",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find the way through."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0229",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Traversing the high bridges of the fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0230",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Tension rises as they hear blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0231",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George finds the way Sam went."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0232",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to follow Sam's path."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0233",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George gasps as he sees the massive lava lake."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0234",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap calls George over."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0235",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George complains about a minor glitch."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0236",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George and Sapnap meet up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0237",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters run through a corridor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0238",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George gasps as he spots Dream's trail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0239",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a run for it."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0240",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream navigates the narrow ledge."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0241",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters spot Dream and yell."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0242",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George screams as he loses track of Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0243",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters complain about Dream's speed."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0244",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream drops down from a ledge, surprising them."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0245",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Confrontation with wither skeletons."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0246",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: blazes start spawning heavily."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0247",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights off several blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0248",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters hear the blazes and approach."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0249",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George and Sapnap plan their attack."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0250",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as they navigate the blaze spawners."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0251",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordination to avoid lava pools."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0252",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George is confused by the layout."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0253",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find the path to the blaze spawner."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0254",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Entering the spawner room."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0255",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's old base."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0256",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discussing where Dream might have fled."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0257",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Traversing the high bridge."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0258",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as he spots Dream's name."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0259",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to corner Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0260",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream tries to escape up a tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0261",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters realize Dream is trapped."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0262",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes an insane jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0263",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream in disbelief at Dream's jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0264",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream lands safely and continues running."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0265",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Sapnap is shocked by Dream's movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0266",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: he enters the Nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0267",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream explores the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0268",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters enter the fortress and search."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0269",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's trail inside."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0270",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream runs into a group of blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0271",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity blaze fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0272",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters hear the fight and rush over."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0273",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns about the blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0274",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream gets hit by a fireball."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0275",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses his shield to block fireballs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0276",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a narrow escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0277",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs a staircase to heal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0278",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters corner Dream at the top."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0279",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights back with high intensity."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0280",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream knocks George down the stairs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0281",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as he falls."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0282",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters regroup to attack again."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0283",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George complains about Dream's damage."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0284",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to block the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0285",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream makes a bold move to break through."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0286",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns Sapnap about Dream's position."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0287",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George tells Sapnap to block the door."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0288",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as Dream gets past."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0289",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream runs towards the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0290",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream escapes the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0291",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity bridge chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0292",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses blocks to block the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0293",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream as they try to catch Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0294",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a quick turn to escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0295",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters lose track of Dream's direction."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0296",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap asks if anyone has arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0297",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George shares his resources."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0298",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters spot Dream's tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0299",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George shoots at Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0300",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he dodges arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0301",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs higher to avoid shots."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0302",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George hits Dream, causing a scream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0303",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream complains about George's accuracy."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0304",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream places an anvil to trap hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0305",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream laughs about his anvil plan."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0306",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George climbs and gets hit by the anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0307",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams in shock as the anvil hits."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0308",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective: he enjoys the successful trap."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0309",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream continues to climb up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0310",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns other hunters about the anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0311",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to avoid the falling anvils."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0312",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream drops another anvil, causing panic."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0313",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George makes a narrow escape from another anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0314",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as he almost gets crushed."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0315",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he prepares for next move."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0316",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream jumps to another structure."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0317",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters are shocked by Dream's jumps."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0318",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as Dream gets away."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0319",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream continues to run on fortress bridges."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0320",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Confrontation with wither skeletons and blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0321",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights off multiple blazes with high intensity."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0322",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream gets hit and screams."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0323",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters hear the blazes and approach."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0324",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George and Sapnap coordinate their attack."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0325",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as they navigate the blaze spawners."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0326",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordination to avoid lava pools."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0327",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George is confused by the layout."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0328",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find the path to the blaze spawner."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0329",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Entering the spawner room."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0330",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's old base."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0331",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discussing where Dream might have fled."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0332",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Traversing the high bridge."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0333",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as he spots Dream's name."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0334",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to corner Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0335",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream tries to escape up a tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0336",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters realize Dream is trapped."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0337",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes an insane jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0338",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream in disbelief at Dream's jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0339",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream lands safely and continues running."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0340",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Sapnap is shocked by Dream's movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0341",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: he enters the Nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0342",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream explores the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0343",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters enter the fortress and search."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0344",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's trail inside."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0345",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream runs into a group of blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0346",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity blaze fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0347",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters hear the fight and rush over."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0348",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns about the blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0349",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream gets hit by a fireball."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0350",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses his shield to block fireballs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0351",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a narrow escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0352",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs a staircase to heal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0353",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters corner Dream at the top."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0354",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights back with high intensity."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0355",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream knocks George down the stairs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0356",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as he falls."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0357",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters regroup to attack again."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0358",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George complains about Dream's damage."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0359",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to block the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0360",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream makes a bold move to break through."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0361",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns Sapnap about Dream's position."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0362",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George tells Sapnap to block the door."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0363",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as Dream gets past."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0364",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream runs towards the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0365",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream escapes the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0366",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity bridge chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0367",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses blocks to block the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0368",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream as they try to catch Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0369",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a quick turn to escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0370",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters lose track of Dream's direction."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0371",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap asks if anyone has arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0372",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George shares his resources."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0373",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters spot Dream's tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0374",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George shoots at Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0375",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he dodges arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0376",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs higher to avoid shots."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0377",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George hits Dream, causing a scream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0378",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Empty transcript and slow transition."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0379",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream complains about George's accuracy."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0380",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet segment with no meaningful dialogue."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0381",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream places an anvil to trap hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0382",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream laughs about his anvil plan."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0383",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silence as they wait for an action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0384",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George climbs and gets hit by the anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0385",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet and empty segment."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0386",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams in shock as the anvil hits."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0387",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective: he enjoys the successful trap."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0388",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream continues to climb up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0389",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns other hunters about the anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0390",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to avoid the falling anvils."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0391",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream drops another anvil, causing panic."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0392",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George makes a narrow escape from another anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0393",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as he almost gets crushed."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0394",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he prepares for next move."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0395",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream jumps to another structure."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0396",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "No speech detected in this transition."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0397",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Lull in action and silence."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0398",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters are shocked by Dream's jumps."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0399",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Unnecessary pause with no audio cues."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0400",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as Dream gets away."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0401",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream continues to run on fortress bridges."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0402",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Quiet segment with no meaningful events."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0403",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Idle gameplay with quiet audio."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0404",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Confrontation with wither skeletons and blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0405",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Quiet and repetitive block mining."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0406",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Transition segment with no speech."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0407",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Lull in the intense action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0408",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights off multiple blazes with high intensity."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0409",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream gets hit and screams."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0410",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters hear the blazes and approach."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0411",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George and Sapnap coordinate their attack."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0412",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as they navigate the blaze spawners."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0413",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordination to avoid lava pools."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0414",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George is confused by the layout."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0415",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find the path to the blaze spawner."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0416",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Entering the spawner room."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0417",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's old base."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0418",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discussing where Dream might have fled."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0419",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Traversing the high bridge."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0420",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as he spots Dream's name."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0421",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to corner Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0422",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream tries to escape up a tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0423",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters realize Dream is trapped."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0424",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes an insane jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0425",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream in disbelief at Dream's jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0426",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream lands safely and continues running."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0427",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Sapnap is shocked by Dream's movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0428",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: he enters the Nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0429",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream explores the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0430",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters enter the fortress and search."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0431",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's trail inside."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0432",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Repetitive and slow movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0433",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream runs into a group of blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0434",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity blaze fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0435",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Lull in combat and movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0436",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters hear the fight and rush over."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0437",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Repetitive block breaking with no dialogue."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0438",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns about the blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0439",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Quiet pause with no significant video elements."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0440",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream gets hit by a fireball."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0441",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses his shield to block fireballs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0442",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a narrow escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0443",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs a staircase to heal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0444",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters corner Dream at the top."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0445",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights back with high intensity."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0446",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream knocks George down the stairs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0447",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as he falls."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0448",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters regroup to attack again."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0449",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George complains about Dream's damage."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0450",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to block the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0451",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Slow traversal with no narration."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0452",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream makes a bold move to break through."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0453",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns Sapnap about Dream's position."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0454",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George tells Sapnap to block the door."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0455",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as Dream gets past."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0456",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream runs towards the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0457",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream escapes the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0458",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity bridge chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0459",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses blocks to block the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0460",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream as they try to catch Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0461",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a quick turn to escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0462",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters lose track of Dream's direction."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0463",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap asks if anyone has arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0464",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George shares his resources."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0465",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters spot Dream's tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0466",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George shoots at Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0467",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he dodges arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0468",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs higher to avoid shots."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0469",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George hits Dream, causing a scream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0470",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream complains about George's accuracy."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0471",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream places an anvil to trap hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0472",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream laughs about his anvil plan."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0473",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George climbs and gets hit by the anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0474",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams in shock as the anvil hits."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0475",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective: he enjoys the successful trap."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0476",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream continues to climb up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0477",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns other hunters about the anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0478",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to avoid the falling anvils."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0479",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream drops another anvil, causing panic."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0480",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George makes a narrow escape from another anvil."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0481",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as he almost gets crushed."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0482",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream's perspective as he prepares for next move."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0483",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream jumps to another structure."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0484",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters are shocked by Dream's jumps."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0485",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as Dream gets away."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0486",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream continues to run on fortress bridges."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0487",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Confrontation with wither skeletons and blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0488",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights off multiple blazes with high intensity."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0489",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream gets hit and screams."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0490",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters hear the blazes and approach."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0491",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George and Sapnap coordinate their attack."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0492",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Quiet and blank section of game play."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0493",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Banter as they navigate the blaze spawners."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0494",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Coordination to avoid lava pools."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0495",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George is confused by the layout."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0496",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find the path to the blaze spawner."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0497",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Entering the spawner room."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0498",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's old base."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0499",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Discussing where Dream might have fled."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0500",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Traversing the high bridge."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0501",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as he spots Dream's name."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0502",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to corner Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0503",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream tries to escape up a tower."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0504",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters realize Dream is trapped."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0505",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes an insane jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0506",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream in disbelief at Dream's jump."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0507",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream lands safely and continues running."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0508",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Sapnap is shocked by Dream's movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0509",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: he enters the Nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0510",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream explores the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0511",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters enter the fortress and search."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0512",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters find Dream's trail inside."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0513",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream runs into a group of blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0514",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity blaze fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0515",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters hear the fight and rush over."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0516",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns about the blazes."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0517",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream gets hit by a fireball."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0518",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses his shield to block fireballs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0519",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a narrow escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0520",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream climbs a staircase to heal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0521",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters corner Dream at the top."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0522",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream fights back with high intensity."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0523",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream knocks George down the stairs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0524",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "George screams as he falls."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0525",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent pause with no game play development."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0526",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters regroup to attack again."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0527",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George complains about Dream's damage."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0528",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters coordinate to block the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0529",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Repetitive and slow movement transition."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0530",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream makes a bold move to break through."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0531",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George warns Sapnap about Dream's position."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0532",
+    "label": "CUT",
+    "confidence": 0.9,
+    "rationale": "Silent section of game play."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0533",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George tells Sapnap to block the door."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0534",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Transition segment with minimal sound."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0535",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "George yells as Dream gets past."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0536",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream runs towards the exit."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0537",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream escapes the fortress corridors."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0538",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's perspective: high-intensity bridge chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0539",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses blocks to block the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0540",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Hunters scream as they try to catch Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0541",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a quick turn to escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0542",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Hunters lose track of Dream's direction."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0543",
+    "label": "CUT",
+    "confidence": 0.95,
+    "rationale": "Silent segment with no audio or visual developments."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0544",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Sapnap asks if anyone has arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0545",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "George shares his resources."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0546",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Amusing banter between players as Sapnap leaves the game in frustration."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0547",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "An extended period of silent gameplay and mining with no commentary."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0548",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "More silent mining of nether gold ore that does not advance the narrative."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0549",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes his way back to the piglins to check on ender pearl trades, advancing his progress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0550",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream discovers no pearls in the piglin trades and has to slay a hoglin."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0551",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quiet segment focusing on inventory management and waiting for piglin barters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0552",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Unnecessary waiting and inventory sorting with no active commentary."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0553",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "A slow-paced transition while waiting for additional piglin trades to finish."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0554",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Dream gets some obsidian and moves on from the piglins, keeping the pacing active."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0555",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Running through the crimson forest with low energy and filler words."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0556",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream reflects on his pearl trading progress and laments the slow speed of obtaining them."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0557",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream evaluates the trade statistics, showing the struggle of getting pearls."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0558",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream explores more of the Nether while talking about how he has searched everywhere."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0559",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream begins mining more gold blocks to continue trading, expressing his frustration with the process."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0560",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Slow-paced mining of gold ore with minimal commentary."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0561",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Repetitive mining and navigation through the nether caves."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0562",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Low-energy travel through the crimson forest with no significant action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0563",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream discovers he has cycled back to the Nether fortress, updating his position."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0564",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream corrects himself on his location as he navigates the complex terrain."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0565",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters confirm they are also in the fortress, building tension."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0566",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Witty wordplay from the hunters adds to the friendly rivalry and entertainment value."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0567",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream enters the warped forest biome, searching for endermen."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0568",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream realizes he's back at the crimson forest, demonstrating the repetitive search loop."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0569",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream laments his bad luck with spawns, which keeps the audience engaged in his struggle."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0570",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "An intense jump scare by a wither skeleton provides a high-energy moment of excitement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0571",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters laugh at Dream's reaction to the skeleton scare, highlighting the group dynamic."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0572",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent travel along the fortress bridge with no dialogue or action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0573",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream slays a wither skeleton and is rewarded with a wither skull."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0574",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream celebrates the rare wither skull drop, building high-energy excitement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0575",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream spots an enderman in the distance, providing a lead for his goal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0576",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream decides to bypass the enderman for now, continuing his search."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0577",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Running along the fortress bridge with no commentary or events."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0578",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "More silent running along the obsidian bridge."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0579",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Dream continues to navigate the dark, long fortress corridors in silence."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0580",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Repetitive, quiet gameplay of Dream traversing the nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0581",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent corridor running with no commentary or plot development."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0582",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters converse about their shared feelings of fatigue, maintaining group interaction."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0583",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream spots a bastion remnant in the distance, providing a key milestone."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0584",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Dream digs through netherrack silently to reach the bastion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0585",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream successfully enters the bastion remnant, progressing his run."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0586",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream celebrates finding the bastion and prepares his strategy."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0587",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream quickly crafts and manages items in preparation for looting."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0588",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Dream assesses his resources and moves toward the loot chests."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0589",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent navigation around the basalt pillars of the bastion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0590",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Dream bridges over lava silently, a low-action setup moment."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0591",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream comments on the piglin brutes' high health, highlighting the danger."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0592",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream spots the treasure room in the bastion, creating anticipation."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0593",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream identifies the bastion as a highly lucrative variant, heightening excitement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0594",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quiet navigation and mapping of the bastion's structures."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0595",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent gameplay as Dream positions himself above the treasure chests."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0596",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters ask why Dream is quiet, prompting a humorous response about his focus."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0597",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters realize Dream must be doing something sneaky, building suspense."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0598",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters discuss an inside joke, adding humor and team chemistry."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0599",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream overhears the hunters' joke and laughs along, keeping the tone light."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0600",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream listens closely to the surrounding sounds, heightening the tension."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0601",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream makes a block structure to trap piglins, demonstrating tactical gameplay."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0602",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters tease Badboyhalo for failing to hit a target, adding playful banter."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0603",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "More playful bickering among the hunters about Bad's performance."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0604",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream sets up the gold block mining setup, showing a classic speedrunner strategy."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0605",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream defends his gold from piglin brutes while harvesting resources."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0606",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent block placing and mining within the secure area."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0607",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream shoots at a piglin and manages his inventory while talking."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0608",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Mining gold blocks silently without any dialogue."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0609",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream reacts to the sounds of the piglins, keeping the audience engaged in his focus."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0610",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters express surprise as Dream's achievement pops up."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0611",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream opens the bastion chest and goes wild with shock at finding diamond armor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0612",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters' reaction of utter disbelief and curiosity at Dream's discovery."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0613",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters interrogate Dream on where he got the diamond armor, creating a hilarious moment."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0614",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream's astonished commentary about never seeing diamond armor in a bastion before."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0615",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream and the hunters continue to marvel at his insane luck."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0616",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream loots more chests and claims this is the most overpowered bastion ever."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0617",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters discuss how rare it is to get diamond armor from a bastion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0618",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream agrees and shares his own shock at the chest contents."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0619",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream continues to loot and find even more incredible treasure."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0620",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream details the endless flow of overpowered loot he is finding."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0621",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream keeps collecting massive amounts of loot, keeping the momentum very high."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0622",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream cleans up his inventory to make space for the insane haul."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0623",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream confidently declares that the hunters are 'done for' now."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0624",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters respond with worry to Dream's boastful declaration."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0625",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent inventory management inside the safe hole."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0626",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "More silent trading and inventory sorting."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0627",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream continues trading with piglins, expressing frustration with the speed."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0628",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Repetitive trading clicks with no active conversation."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0629",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent wait time during the bartering process."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0630",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Dream receives more items and prepares to leave the trading chamber."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0631",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream enthusiastically states 'this is the best' as he gets pearls."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0632",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent wait time as piglins pick up more gold ingots."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0633",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent gameplay wait for the bartering animations to finish."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0634",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Dream checks the pearl count and decides he is nearly ready."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0635",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream emphasizes how crazy his current setup is, hyping up the audience."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0636",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters mock Dream's excitement, maintaining the playful atmosphere."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0637",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream promises they will understand once they see him, hyping the upcoming fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0638",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent inventory management and bartering clicks."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0639",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "More silent wait time for piglin trades to finish."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0640",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Low-action segment with quiet bartering gameplay."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0641",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent bartering wait with no commentary."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0642",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quietly picking up trades with no talk."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0643",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream defends his excitement and jokes with the hunters about the 'insane' run."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0644",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream ranks this bastion as one of the craziest structures he's ever seen."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0645",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters express mild skepticism, building the rival narrative."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0646",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream continues to hype the upcoming showdown with the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0647",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent crafting and sorting of items inside the bastion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0648",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "More quiet crafting inside the bastion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0649",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Sorting out the inventory space with no commentary."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0650",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent crafting and block preparations."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0651",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "More quiet item management with no dialogue."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0652",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet wait time as Dream finalizes his inventory."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0653",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream checks the drop zone one last time for any additional items."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0654",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream calls the loot 'incredible' as he prepares to exit the bastion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0655",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters mock Dream's constant use of the word 'incredible'."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0656",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream promises that they will be surprised by his power level."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0657",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream explains his transition from struggling to feeling highly confident."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0658",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream makes his final exit from the bastion remnant."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0659",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent block placing as Dream bridges out of the bastion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0660",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent travel through the nether caves."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0661",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters confirm they are ready to engage him."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0662",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Low-energy travel through the nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0663",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters discuss his gear, noting he obtained a crossbow."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0664",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters confidently declare they will beat Dream regardless of his gear."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0665",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream jokes about how he barely has space for all of his loot."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0666",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Dream walks silently along the nether fortress bridges."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0667",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream estimates how much more time he needs to prepare."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0668",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters laugh at Dream's estimate, adding to the entertainment."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0669",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "A highly amusing moment as one of the hunters makes a joke about their mic."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0670",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent gameplay as Dream explores the nether fortress bridges."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0671",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters continue to laugh and tease each other about the mic joke."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0672",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "More friendly banter and laughter among the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0673",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream reflects on his great progress and high spirits."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0674",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters tease Dream about his overconfidence."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0675",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream defends his confidence, emphasizing his newly acquired gear."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0676",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters jokingly tell Dream to enjoy his brief moment of happiness."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0677",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent traversal of the nether terrain."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0678",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters spot Dream and coordinate their movement."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0679",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters question what Bad is doing, maintaining group dynamic."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0680",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters joke with Bad about his confused navigation."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0681",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent movement through the warped forest biome."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0682",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream updates his position as he navigates the warped forest."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0683",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent travel with no significant events."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0684",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Dream prepares to head back to the overworld."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0685",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent movement towards the portal room."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0686",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "More silent running through the fortress hallways."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0687",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quiet gameplay with no commentary or action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0688",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent navigation of the nether fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0689",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream makes a wrong turn, adding tension as hunters close in."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0690",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters tease Dream about his confusion."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0691",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent running along the nether bridges."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0692",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "More silent exploration of the fortress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0693",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet navigation with no noteworthy action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0694",
+    "label": "KEEP",
+    "confidence": 0.8,
+    "rationale": "Dream updates his location to the warped forest."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0695",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent running through the warped forest trees."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0696",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Quiet exploration with no dialogue."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0697",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream remarks on the slow pace of the nether phase, summarizing the current state."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0698",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream complains about the tedious pearl bartering process."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0699",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "The hunters joke about the 'broken' trade machine, adding humor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0700",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Playful banter about the trading luck continues."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0701",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent block breaking in the warped forest."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0702",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quietly traversing the crimson forest."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0703",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent gameplay with no active commentary."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0704",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream pleads with the piglins for better trades, highlighting his desperation."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0705",
+    "label": "KEEP",
+    "confidence": 0.85,
+    "rationale": "Dream expresses frustration with the tedious trading, building sympathy."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0706",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters react with excitement as they find Dream's trail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0707",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "An intense encounter as the hunters surprise Dream, leading to a chaotic fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0708",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "High-energy combat as Dream is cornered and has to defend himself against multiple hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0709",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream makes a daring escape using ender pearls and blocks, creating a thrilling sequence."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0710",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream successfully escapes back to the overworld, leading to a major transition."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0711",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters coordinate their pursuit into the overworld, maintaining the high-stakes tension."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0712",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters prepare to enter the portal together to maintain their numbers."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0713",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters count down and enter the portal together, creating a dramatic moment."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0714",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters emerge in the overworld and immediately search for Dream's location."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0715",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters locate Dream's tunnel and begin digging down after him."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0716",
+    "label": "CUT",
+    "confidence": 0.85,
+    "rationale": "Silent digging through sand blocks as the hunters pursue Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0717",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "A shocking moment as Dream uses TNT to blow up the hunters, causing massive damage."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0718",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "High-energy reactions as the TNT trap completely disrupts the hunters' attack."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0719",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream takes advantage of the chaos to escape, maintaining high tension."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0720",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters scramble to recover from the explosion and pursue Dream again."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0721",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The chase continues across the desert hills with active callouts from both sides."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0722",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses his speed and vertical movement to stay ahead of the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0723",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters coordinate their attacks to corner Dream as he runs."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0724",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream makes a precise turn to avoid the hunters' line of sight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0725",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream spots an opportunity to heal and adjust his armor."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0726",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream puts his diamond armor back on, prompting surprised reactions from the hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0727",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters realize Dream has diamond armor, increasing the stakes of the chase."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0728",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The chase intensifies as the hunters realize Dream is much stronger now."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0729",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream continues to run, using his shield to block incoming arrows."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0730",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters try to land a critical hit on Dream as he navigates the terrain."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0731",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses a water bucket to cushion his fall, showing a classic clutch move."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0732",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters are amazed by Dream's water clutch, adding to his legendary status."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0733",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream continues his escape, weaving through the desert structures."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0734",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters struggle to keep up as Dream uses his superior mobility."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0735",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters coordinate their movements to trap Dream at the next ridge."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0736",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream manages to outmaneuver the hunters again, keeping the tension high."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0737",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters try to predict Dream's path, but he keeps changing direction."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0738",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream finds a moment to eat and recover his health, keeping his run alive."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0739",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters close in on Dream again as he finishes eating."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0740",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "An intense encounter as Dream has to fight his way past several hunters."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0741",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream makes a daring escape using ender pearls, creating a thrilling climax."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0742",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters' reaction of absolute shock and frustration at Dream's escape."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0743",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream successfully escapes the immediate danger, securing his progress."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0744",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters reflect on how close they were to catching Dream, maintaining the dramatic narrative."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0745",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters discuss their next strategy, preparing for the final showdown."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0746",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters prepare their gear and resources for the upcoming battle."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0747",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters coordinate their movements to track Dream's path."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0748",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters identify Dream's direction, keeping the chase alive."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0749",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The chase continues across the desert, with the hunters gaining ground."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0750",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream uses his mobility to stay ahead, but the hunters are hot on his trail."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0751",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters close the gap, creating a highly tense situation."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0752",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "An intense skirmish breaks out as the hunters engage Dream in combat."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0753",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Dream manages to fend off the hunters and escape again, showing his skill."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0754",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters express frustration at their inability to capture Dream."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0755",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters regroup and plan their next move, keeping the narrative moving."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0756",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters prepare for the final confrontation in the End."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0757",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters coordinate their resources to ensure they are fully prepared."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0758",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters make their final preparations before entering the End portal."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0759",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters enter the End portal together, leading to the final stage."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0760",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters emerge in the End and immediately search for the Ender Dragon."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0761",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters locate the Ender Dragon and prepare for the final battle."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0762",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The final battle begins, with the hunters attacking the Ender Dragon."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0763",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "An intense fight as the hunters coordinate their attacks against the dragon."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0764",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters manage to deal significant damage to the dragon, progressing the fight."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0765",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The Ender Dragon fights back, creating a highly chaotic and exciting sequence."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0766",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters struggle to maintain their footing as the dragon attacks."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0767",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters coordinate their healing and resource management."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0768",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The final battle reaches its climax as the dragon's health drops low."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0769",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "An incredibly tense moment as the hunters make their final push to defeat the dragon."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0770",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The Ender Dragon is defeated, leading to a dramatic explosion of experience points."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0771",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters celebrate their hard-fought victory, concluding the manhunt."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0772",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "The hunters reflect on the incredible match and share their final thoughts."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0773",
+    "label": "KEEP",
+    "confidence": 0.95,
+    "rationale": "Dream congratulates the hunters on their victory, ending the video on a positive note."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0774",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "The hunters thank Dream for the amazing game, showcasing their sportsmanship."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0775",
+    "label": "KEEP",
+    "confidence": 0.9,
+    "rationale": "Final wrap-up commentary as the video comes to a satisfying close."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0776",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Low-action outro sequence with no significant content."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0777",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent outro with minimal dialogue."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0778",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet gameplay footage as the video fades out."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0779",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent gameplay as the credits prepare to roll."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0780",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Quiet outro footage with no commentary."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0781",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Final moments of the video with no significant action."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0782",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Silent outro screen."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0783",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Fading to black with no audio."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0784",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0785",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0786",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0787",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0788",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0789",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0790",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0791",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0792",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0793",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0794",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0795",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0796",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0797",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0798",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0799",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0800",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0801",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0802",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0803",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0804",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0805",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0806",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0807",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0808",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0809",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0810",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0811",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0812",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0813",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0814",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0815",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0816",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0817",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0818",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0819",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0820",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0821",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0822",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0823",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0824",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0825",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0826",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0827",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0828",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0829",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0830",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0831",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0832",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0833",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0834",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0835",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0836",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0837",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0838",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0839",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0840",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0841",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0842",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0843",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0844",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0845",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0846",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0847",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0848",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0849",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0850",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0851",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0852",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0853",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0854",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0855",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0856",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0857",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0858",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0859",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0860",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0861",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0862",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0863",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0864",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0865",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0866",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0867",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0868",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0869",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0870",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0871",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0872",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0873",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0874",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0875",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0876",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0877",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0878",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0879",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0880",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0881",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0882",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0883",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0884",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0885",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0886",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0887",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0888",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0889",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0890",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0891",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0892",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0893",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0894",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0895",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0896",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0897",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0898",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0899",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0900",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0901",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0902",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0903",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0904",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0905",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0906",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0907",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0908",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0909",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0910",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0911",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0912",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0913",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0914",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0915",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0916",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0917",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0918",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0919",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0920",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0921",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0922",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0923",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0924",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0925",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0926",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0927",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0928",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0929",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0930",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0931",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0932",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0933",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0934",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0935",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0936",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0937",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0938",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0939",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0940",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0941",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0942",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0943",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0944",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0945",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0946",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0947",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0948",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0949",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0950",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0951",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0952",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0953",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0954",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0955",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0956",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0957",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0958",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0959",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0960",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0961",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0962",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0963",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0964",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0965",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0966",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0967",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0968",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0969",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0970",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0971",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0972",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0973",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0974",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0975",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0976",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0977",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0978",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0979",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0980",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0981",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0982",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0983",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0984",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0985",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0986",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0987",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0988",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0989",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0990",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0991",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0992",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0993",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0994",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0995",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0996",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0997",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0998",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0999",
+    "label": "CUT",
+    "confidence": 0.8,
+    "rationale": "Faded to black."
+  }
+]

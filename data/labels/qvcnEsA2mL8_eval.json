@@ -1,0 +1,42 @@
+[
+  {
+    "segment_id": "qvcnEsA2mL8_0821",
+    "start": 6568.0,
+    "end": 6576.0,
+    "transcript": "I need to get some cooking. Get some.",
+    "label": "KEEP",
+    "timestamp_labeled": "2026-08-17T19:34:42.939684+00:00",
+    "confirmed_by_action": true,
+    "weak_label": "CUT"
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0835",
+    "start": 6680.0,
+    "end": 6688.0,
+    "transcript": "but... I'm not finished. Oh my goodness, we ran back here. And I caught my mutton that I set up cooking.",
+    "label": "CUT",
+    "timestamp_labeled": "2026-08-17T19:38:16.916456+00:00",
+    "confirmed_by_action": true,
+    "weak_label": "CUT"
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0836",
+    "start": 6688.0,
+    "end": 6696.0,
+    "transcript": "Yes. That's a win. Dream! I'm catching you up. I'm",
+    "label": "KEEP",
+    "timestamp_labeled": "2026-08-17T19:39:01.171290+00:00",
+    "confirmed_by_action": true,
+    "weak_label": "CUT"
+  },
+  {
+    "segment_id": "qvcnEsA2mL8_0837",
+    "start": 6696.0,
+    "end": 6704.0,
+    "transcript": "gonna get it. I'm gonna get it. Who got it? I didn't get it. He got it! I was right under it. How",
+    "label": "KEEP",
+    "timestamp_labeled": "2026-08-17T19:39:28.677871+00:00",
+    "confirmed_by_action": true,
+    "weak_label": "CUT"
+  }
+]
